@@ -1,0 +1,33 @@
+<!-- @dsCard group="Code" height=330 subtitle="Added lines lit, removed lines flared, both marked with a sign" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diff preview</title>
+<style>
+.pv{padding:16px}.pv .hl-slab{overflow:hidden}
+</style>
+</head>
+<body>
+<div id="root" class="pv"><section class="hl-slab" aria-label="Diff of auth.ts">
+<div class="hl-crumbs"><span>src</span><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-right"/></svg><span>middleware</span><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-right"/></svg><span><span class="hl-tab__kind">TS</span> auth.ts</span></div>
+<div class="hl-diff" tabindex="0" role="region" aria-label="auth.ts changes">
+<div class="hl-diff__row"><span class="hl-diff__n">1</span><span class="hl-diff__s" aria-hidden="true"> </span><span><span class="hl-syn-kw">import type</span> { Request, Response, NextFunction } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'express'</span></span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span><span class="hl-syn-kw">import</span> { legacySession } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'./session'</span></span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">2</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span><span class="hl-syn-kw">import</span> { verifyAccessToken } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'@auth-core/v2'</span></span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">3</span><span class="hl-diff__s" aria-hidden="true"> </span><span></span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">4</span><span class="hl-diff__s" aria-hidden="true"> </span><span><span class="hl-syn-kw">export async function</span> <span class="hl-syn-fn">authenticate</span>(req: <span class="hl-syn-type">Request</span>, res: <span class="hl-syn-type">Response</span>, next: <span class="hl-syn-type">NextFunction</span>) {</span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span>  <span class="hl-syn-kw">await</span> <span class="hl-syn-fn">legacySession</span>(req, res, () => {})</span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span>  <span class="hl-syn-kw">if</span> (!req.session?.userId) <span class="hl-syn-kw">return</span> res.<span class="hl-syn-fn">status</span>(401).<span class="hl-syn-fn">end</span>()</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">5</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">const</span> token = <span class="hl-syn-fn">bearerFrom</span>(req)</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">6</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">if</span> (!token) <span class="hl-syn-kw">return</span> res.<span class="hl-syn-fn">status</span>(401).<span class="hl-syn-fn">end</span>()</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">7</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">const</span> claims = <span class="hl-syn-kw">await</span> <span class="hl-syn-fn">verifyAccessToken</span>(token)</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">8</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  req.user = { id: claims.sub, scope: claims.scope }</span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">9</span><span class="hl-diff__s" aria-hidden="true"> </span><span>  <span class="hl-syn-fn">next</span>()</span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">10</span><span class="hl-diff__s" aria-hidden="true"> </span><span>}</span></div>
+</div></section></div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

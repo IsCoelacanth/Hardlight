@@ -1,0 +1,45 @@
+<!-- @dsCard group="Actions" height=170 subtitle="Light, line, ghost and flare, in three sizes" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Button preview</title>
+<style>
+.pv{display:grid;gap:16px;padding:22px}
+.r{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="r">
+  <button class="hl-btn hl-btn--light" type="button">Apply changes</button>
+  <button class="hl-btn hl-btn--line" type="button">Review diff</button>
+  <button class="hl-btn hl-btn--ghost" type="button">Skip</button>
+  <button class="hl-btn hl-btn--flare" type="button" id="del">Discard branch</button>
+</div>
+<div class="r">
+  <button class="hl-btn hl-btn--light is-sm" type="button">Small</button>
+  <button class="hl-btn hl-btn--light" type="button">Regular</button>
+  <button class="hl-btn hl-btn--light is-lg" type="button">Large</button>
+  <button class="hl-btn hl-btn--light hl-btn--icon" type="button" aria-label="Send" data-tip="Send" data-tip-kbd="⏎"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-send"/></svg></button>
+  <button class="hl-btn hl-btn--line hl-btn--icon" type="button" aria-label="Copy" data-tip="Copy"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-copy"/></svg></button>
+  <button class="hl-btn hl-btn--ghost hl-btn--icon" type="button" aria-label="Pin to context" aria-pressed="true" data-tip="Pinned"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-attach"/></svg></button>
+</div>
+<div class="r">
+  <button class="hl-btn hl-btn--line is-busy" type="button" aria-busy="true" aria-disabled="true">Running tests</button>
+  <button class="hl-btn hl-btn--light" type="button" disabled>Apply changes</button>
+  <button class="hl-btn hl-btn--line" type="button" disabled>Review diff</button>
+</div>
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  var d = document.getElementById('del'), armed = false, t;
+  d.addEventListener('click', function () {
+    if (!armed) { armed = true; d.textContent = 'Press again to discard'; t = setTimeout(function () { armed = false; d.textContent = 'Discard branch'; }, 3000); return; }
+    clearTimeout(t); armed = false; d.textContent = 'Discard branch';
+    H.toast('Branch discarded', { tone: 'fail', action: 'Undo', onAction: function () { H.toast('Branch restored'); } });
+  }); }
+</script>
+</body>
+</html>

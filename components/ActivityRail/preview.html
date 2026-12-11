@@ -1,0 +1,32 @@
+<!-- @dsCard group="Navigation" height=330 subtitle="The vertical tool rail on the window edge" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ActivityRail preview</title>
+<style>
+.pv{padding:16px;display:flex}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<nav class="hl-rail" aria-label="Tools">
+  <button class="hl-rail__btn" type="button" aria-current="page" aria-label="Explorer" data-tip="Explorer" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-files"/></svg></button>
+  <button class="hl-rail__btn" type="button" aria-label="Search" data-tip="Search" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-search"/></svg></button>
+  <button class="hl-rail__btn" type="button" aria-label="Source control, 1 change" data-tip="Source control" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-branch"/></svg><span class="hl-rail__badge" aria-hidden="true">1</span></button>
+  <button class="hl-rail__btn" type="button" aria-label="Run and debug" data-tip="Run and debug" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-run"/></svg></button>
+  <button class="hl-rail__btn" type="button" aria-label="Extensions" data-tip="Extensions" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-blocks"/></svg></button>
+  <span class="hl-spacer" style="min-height:48px"></span>
+  <span class="hl-rail__sep" aria-hidden="true"></span>
+  <button class="hl-rail__btn" type="button" aria-label="Account" data-tip="Account" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-user"/></svg></button>
+  <button class="hl-rail__btn" type="button" aria-label="Settings" data-tip="Settings" data-tip-place="right"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-sliders"/></svg></button>
+</nav>
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  var bs = document.querySelectorAll('.hl-rail__btn');
+  bs.forEach(function (b, i) { if (i < 5) b.addEventListener('click', function () { bs.forEach(function (x, j) { if (j < 5) x.removeAttribute('aria-current'); }); b.setAttribute('aria-current', 'page'); }); }); }
+</script>
+</body>
+</html>

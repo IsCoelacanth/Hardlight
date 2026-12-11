@@ -1,0 +1,22 @@
+<!-- @dsCard group="Foundations" height=230 subtitle="24px drawings, 1.5 stroke, square caps, mitred corners" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Icons preview</title>
+<style>
+.pv{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:4px;padding:16px}
+.ic{display:grid;justify-items:center;gap:6px;padding:10px 4px;color:var(--ink-2);border:1px solid transparent;border-radius:var(--r-edge)}
+.ic:hover{color:var(--light);border-color:var(--edge);background:var(--slab)}
+.ic span{font-family:var(--font-mono);font-size:10px;color:var(--ink-3)}
+</style>
+</head>
+<body>
+<div id="root" class="pv"></div>
+<script>
+var H = window.Hardlight; if (H) { H.icons(); var r = document.getElementById('root');
+  r.innerHTML = H.iconNames.map(function (n) { return '<div class="ic">' + H.icon(n, 20) + '<span>' + n + '</span></div>'; }).join(''); }
+</script>
+</body>
+</html>

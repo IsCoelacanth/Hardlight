@@ -1,0 +1,22 @@
+<!-- @dsCard group="Inputs" height=124 subtitle="A square thumb that ignites when on" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch preview</title>
+<style>
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;padding:22px}
+@media (max-width:600px){.pv{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<button class="hl-switch" type="button" role="switch" aria-checked="true"><span class="hl-switch__track"><span class="hl-switch__thumb"></span></span><span>Ask before editing files<span class="hl-switch__sub">The agent stops at every write</span></span></button>
+<button class="hl-switch" type="button" role="switch" aria-checked="false"><span class="hl-switch__track"><span class="hl-switch__thumb"></span></span><span>Run tests after each step<span class="hl-switch__sub">Adds about 40 seconds per step</span></span></button>
+<button class="hl-switch" type="button" role="switch" aria-checked="false" disabled><span class="hl-switch__track"><span class="hl-switch__thumb"></span></span><span>Push to remote</span></button>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

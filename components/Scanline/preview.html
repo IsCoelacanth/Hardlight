@@ -1,0 +1,25 @@
+<!-- @dsCard group="Instruments" height=100 subtitle="Progress as a single line of moving light" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanline preview</title>
+<style>
+.pv{display:grid;gap:18px;padding:24px}
+.r{display:grid;grid-template-columns:150px 1fr 40px;gap:14px;align-items:center;font-size:13px;color:var(--ink-2)}
+.r .hl-step__m{text-align:right}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="r"><span>Indexing workspace</span><div class="hl-scan is-sweep" role="progressbar" aria-label="Indexing workspace"></div><span class="hl-step__m"></span></div>
+<div class="r"><span>Running tests</span><div class="hl-scan" role="progressbar" aria-label="Running tests" aria-valuemin="0" aria-valuemax="100" id="p"><i class="hl-scan__fill"></i></div><span class="hl-step__m" id="pv">0%</span></div>
+</div>
+<script>
+var H = window.Hardlight; if (H) { var s = H.scan(document.getElementById('p')), v = 0.18, out = document.getElementById('pv');
+  function step() { s.set(v); out.textContent = Math.round(v * 100) + '%'; v = v >= 1 ? 0.05 : Math.min(1, v + 0.07); }
+  step(); setInterval(function () { if (window.Hardlight && window.Hardlight.reducedMotion()) return; step(); }, 700); }
+</script>
+</body>
+</html>

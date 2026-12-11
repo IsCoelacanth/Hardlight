@@ -1,0 +1,177 @@
+{
+  "manifestVersion": 3,
+  "name": "Hardlight",
+  "namespace": "Hardlight",
+  "files": [
+    "1-light.md",
+    "2-composition.md",
+    "components/ActivityRail/README.md",
+    "components/Button/README.md",
+    "components/Composer/README.md",
+    "components/Diff/README.md",
+    "components/EmptyState/README.md",
+    "components/Field/README.md",
+    "components/Gate/README.md",
+    "components/Ground/README.md",
+    "components/Icons/README.md",
+    "components/Kbd/README.md",
+    "components/Menu/README.md",
+    "components/Message/README.md",
+    "components/Meter/README.md",
+    "components/Omnibar/README.md",
+    "components/Readout/README.md",
+    "components/Scanline/README.md",
+    "components/Segmented/README.md",
+    "components/Signal/README.md",
+    "components/Slab/README.md",
+    "components/Switch/README.md",
+    "components/Tabs/README.md",
+    "components/Tag/README.md",
+    "components/Toast/README.md",
+    "components/ToolSteps/README.md",
+    "components/Tooltip/README.md",
+    "components/Window/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "fonts/AtkinsonHyperlegibleMono-Variable.woff2",
+    "fonts/AtkinsonHyperlegibleNext-Variable.woff2",
+    "fonts/FamiljenGrotesk-Variable.woff2",
+    "fonts/OFL.txt",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Ground",
+      "group": "Foundations",
+      "summary": "The one backdrop every entity floats on: a pane of smoked, weathered glass over void, with two pools of halo-far light behind it."
+    },
+    {
+      "name": "Slab",
+      "group": "Surfaces",
+      "summary": "An independent entity: a matte slab surface with an edge, a black lift shadow and a seam of light along its top."
+    },
+    {
+      "name": "Window",
+      "group": "Surfaces",
+      "summary": "An application frame: a title bar and a stage of entities on the ground, as rail, editor and agent slabs."
+    },
+    {
+      "name": "EmptyState",
+      "group": "Surfaces",
+      "summary": "The one scenic moment: a hero title over the horizon, for a workspace with nothing running yet."
+    },
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "Four kinds of button: emissive light, hairline line, ghost and flare."
+    },
+    {
+      "name": "Kbd",
+      "group": "Actions",
+      "summary": "Keycaps for shortcuts: mono glyphs in a rim box with a 2px hard bottom edge."
+    },
+    {
+      "name": "Field",
+      "group": "Inputs",
+      "summary": "A text or code input recessed into a well, with a mono label above and help below."
+    },
+    {
+      "name": "Omnibar",
+      "group": "Inputs",
+      "summary": "The single search field in a window's title bar, for files, symbols and commands."
+    },
+    {
+      "name": "Switch",
+      "group": "Inputs",
+      "summary": "An on/off switch with a square thumb that ignites and a filament of light behind it."
+    },
+    {
+      "name": "Segmented",
+      "group": "Inputs",
+      "summary": "One choice from two to five options, shown side by side with a lit rail under the current one."
+    },
+    {
+      "name": "Tag",
+      "group": "Status",
+      "summary": "A small mono label in a hairline box, for kinds, states and context items."
+    },
+    {
+      "name": "Signal",
+      "group": "Status",
+      "summary": "State as one of three Bauhaus shapes plus a word: circle for the light, triangle for a person, square for failure."
+    },
+    {
+      "name": "Tabs",
+      "group": "Navigation",
+      "summary": "Editor tabs: flat cells on slab-2, with a 2px light bar along the top of the current tab."
+    },
+    {
+      "name": "ActivityRail",
+      "group": "Navigation",
+      "summary": "The vertical tool rail on the window's left edge: 36px icon buttons in a 48px slab."
+    },
+    {
+      "name": "Diff",
+      "group": "Code",
+      "summary": "A code diff: added lines lit on light-wash, removed lines on flare-wash, each with a sign and a 2px edge."
+    },
+    {
+      "name": "Message",
+      "group": "Assistant",
+      "summary": "Chat turns: a person speaks from a raised slab on the right; the agent speaks directly on the surface."
+    },
+    {
+      "name": "Composer",
+      "group": "Assistant",
+      "summary": "The prompt slab: a borderless textarea, attached context as tags, and a bar of tools with the light send button."
+    },
+    {
+      "name": "ToolSteps",
+      "group": "Assistant",
+      "summary": "A vertical list of what the agent did, is doing and is waiting on, joined by a thin line."
+    },
+    {
+      "name": "Gate",
+      "group": "Assistant",
+      "summary": "The agent stops and asks: an amber-edged slab with the action, its target and the choices."
+    },
+    {
+      "name": "Meter",
+      "group": "Instruments",
+      "summary": "Context used, as a row of light cells with a bright head; it turns amber past the warning line."
+    },
+    {
+      "name": "Readout",
+      "group": "Instruments",
+      "summary": "Instrument numbers: wide mono digits in light with a glow, inside a scanlined well."
+    },
+    {
+      "name": "Scanline",
+      "group": "Instruments",
+      "summary": "Progress as one line of light: a sweep when the length is unknown, a filling line with a bright tip when it is known."
+    },
+    {
+      "name": "Menu",
+      "group": "Overlays",
+      "summary": "A popup of actions on a slab: items light from the left on hover and focus; destructive items flare."
+    },
+    {
+      "name": "Toast",
+      "group": "Overlays",
+      "summary": "A short report in the corner: a glyph, one sentence, an optional action, and a lit seam along the top."
+    },
+    {
+      "name": "Tooltip",
+      "group": "Overlays",
+      "summary": "A one-line label for icon buttons, with optional keys, shown on hover and focus."
+    },
+    {
+      "name": "Icons",
+      "group": "Foundations",
+      "summary": "The icon set: 24px drawings with a 1.5 stroke, square caps and mitred corners, with the same hard corners as the slabs."
+    }
+  ],
+  "assetGroups": []
+}

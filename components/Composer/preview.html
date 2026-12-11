@@ -1,0 +1,33 @@
+<!-- @dsCard group="Assistant" height=190 subtitle="The prompt slab lights its edge while you type" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Composer preview</title>
+<style>
+.pv{padding:20px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<form class="hl-composer" onsubmit="return false">
+  <div class="hl-composer__attach"><span class="hl-tag is-light is-file"><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-code"/></svg>auth.ts<button class="hl-tag__x" type="button" aria-label="Remove auth.ts"><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-x"/></svg></button></span><span class="hl-tag is-file"><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-files"/></svg>AGENTS.md</span></div>
+  <textarea class="hl-composer__input" rows="1" aria-label="Message the agent" placeholder="Ask, plan or act. @ to add context"></textarea>
+  <div class="hl-composer__bar">
+    <button class="hl-btn hl-btn--ghost hl-btn--icon is-sm" type="button" aria-label="Add context" data-tip="Add context"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-plus"/></svg></button>
+    <button class="hl-btn hl-btn--ghost is-sm" type="button" aria-haspopup="menu" aria-controls="mm" aria-expanded="false"><span class="hl-mark" aria-hidden="true"></span>Fusion<svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-down"/></svg></button>
+    <span class="hl-spacer"></span>
+    <button class="hl-btn hl-btn--ghost hl-btn--icon is-sm" type="button" aria-label="Dictate" data-tip="Dictate"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-mic"/></svg></button>
+    <button class="hl-btn hl-btn--light hl-btn--icon is-sm" type="submit" aria-label="Send" data-tip="Send" data-tip-kbd="⏎"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-send"/></svg></button>
+  </div>
+</form>
+<div class="hl-menu" role="menu" id="mm" aria-label="Model">
+  <button class="hl-menu__item" type="button" role="menuitemradio" aria-checked="true">Fusion</button>
+  <button class="hl-menu__item" type="button" role="menuitemradio" aria-checked="false">Fusion Swift</button>
+  <button class="hl-menu__item" type="button" role="menuitemradio" aria-checked="false">Fusion Deep</button>
+</div>
+</div>
+<script>var H = window.Hardlight; if (H) { H.init(document.getElementById('root')); document.querySelector('.hl-composer__input').focus(); }</script>
+</body>
+</html>

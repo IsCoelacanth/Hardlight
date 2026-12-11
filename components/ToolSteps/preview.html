@@ -1,0 +1,24 @@
+<!-- @dsCard group="Assistant" height=220 subtitle="What the agent did, is doing, and is waiting on" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToolSteps preview</title>
+<style>
+.pv{padding:20px 24px;max-width:560px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<ol class="hl-steps" aria-label="Agent steps">
+  <li class="hl-step" data-tone="done"><span class="hl-step__g"><i class="hl-glyph" data-tone="done" aria-hidden="true"></i></span><span>Read <code class="hl-code">session.ts</code> and <code class="hl-code">AGENTS.md</code></span><span class="hl-step__m">1.2 s</span></li>
+  <li class="hl-step" data-tone="done"><span class="hl-step__g"><i class="hl-glyph" data-tone="done" aria-hidden="true"></i></span><span>Rewrote <code class="hl-code">authenticate()</code> to verify bearer tokens</span><span class="hl-step__m">+8 −4</span></li>
+  <li class="hl-step" data-tone="fail"><span class="hl-step__g"><i class="hl-glyph" data-tone="fail" aria-hidden="true"></i></span><span>orders.spec.ts failed: 2 of 31 tests expect a cookie</span><span class="hl-step__m">14.0 s</span></li>
+  <li class="hl-step" data-tone="run" aria-current="step"><span class="hl-step__g"><i class="hl-glyph" data-tone="run" aria-hidden="true"></i></span><span>Updating <code class="hl-code">orders.ts</code> to read <code class="hl-code">req.user</code></span><span class="hl-step__m">00:06</span></li>
+  <li class="hl-step" data-tone="wait"><span class="hl-step__g"><i class="hl-glyph" data-tone="wait" aria-hidden="true"></i></span><span>Replace <code class="hl-code">RedisSessionStore</code> — needs your approval</span><span class="hl-step__m"></span></li>
+  <li class="hl-step" data-tone="idle"><span class="hl-step__g"><i class="hl-glyph" data-tone="idle" aria-hidden="true"></i></span><span>Run the full suite</span><span class="hl-step__m"></span></li>
+</ol>
+</div>
+</body>
+</html>

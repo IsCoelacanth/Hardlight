@@ -1,0 +1,24 @@
+<!-- @dsCard group="Assistant" height=300 subtitle="A person speaks from a slab; the agent speaks on the surface" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Message preview</title>
+<style>
+.pv{padding:20px 24px}
+</style>
+</head>
+<body>
+<div id="root" class="pv"><div class="hl-thread">
+<div class="hl-msg hl-msg--user"><p>Finish the auth-core v2 migration in api-gateway. Read <code class="hl-code">session.ts</code> and <code class="hl-code">AGENTS.md</code> first, and ask me before you touch <code class="hl-code">RedisSessionStore</code>.</p></div>
+<div class="hl-msg hl-msg--agent">
+  <div class="hl-msg__who"><span class="hl-mark" aria-hidden="true"></span><span class="hl-label">Agent</span></div>
+  <p id="s"><code class="hl-code">auth.ts</code> and <code class="hl-code">orders.ts</code> still read the cookie session, and production runs on <code class="hl-code">RedisSessionStore</code>.</p>
+  <div class="hl-msg__meta"><span>Read 3 files</span><span>·</span><span>Thought for 6 s</span><button class="hl-btn hl-btn--ghost hl-btn--icon is-sm" type="button" aria-label="Copy" data-tip="Copy"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-copy"/></svg></button></div>
+</div>
+</div></div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

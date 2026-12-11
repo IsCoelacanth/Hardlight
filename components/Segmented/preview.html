@@ -1,0 +1,27 @@
+<!-- @dsCard group="Inputs" height=76 subtitle="One choice from a few, with a lit rail under the current one" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segmented preview</title>
+<style>
+.pv{display:flex;flex-wrap:wrap;gap:24px;align-items:center;padding:22px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-seg" role="radiogroup" aria-label="Agent mode">
+  <button class="hl-seg__opt" type="button" role="radio" aria-checked="false" data-value="ask">Ask</button>
+  <button class="hl-seg__opt" type="button" role="radio" aria-checked="true" data-value="plan">Plan</button>
+  <button class="hl-seg__opt" type="button" role="radio" aria-checked="false" data-value="act">Act</button>
+</div>
+<div class="hl-seg" role="radiogroup" aria-label="Diff view">
+  <button class="hl-seg__opt" type="button" role="radio" aria-checked="true" data-value="inline"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-layers"/></svg>Inline</button>
+  <button class="hl-seg__opt" type="button" role="radio" aria-checked="false" data-value="split"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-grid"/></svg>Split</button>
+</div>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

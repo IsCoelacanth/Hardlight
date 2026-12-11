@@ -1,0 +1,36 @@
+<!-- @dsCard group="Overlays" height=290 subtitle="Items light from the left; destructive items flare" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu preview</title>
+<style>
+.pv{display:flex;gap:28px;align-items:start;padding:20px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-menu is-inline" role="menu" aria-label="File actions (static example)">
+  <div class="hl-menu__label hl-label" role="presentation">auth.ts</div>
+  <button class="hl-menu__item" type="button" role="menuitem" tabindex="-1"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-attach"/></svg>Add to context<span class="hl-kbds"><kbd class="hl-kbd">⌘</kbd><kbd class="hl-kbd">L</kbd></span></button>
+  <button class="hl-menu__item is-active" type="button" role="menuitem" tabindex="-1"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-code"/></svg>Explain this file</button>
+  <button class="hl-menu__item" type="button" role="menuitem" tabindex="-1"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-copy"/></svg>Copy path<span class="hl-kbds"><kbd class="hl-kbd">⌥</kbd><kbd class="hl-kbd">C</kbd></span></button>
+  <button class="hl-menu__item" type="button" role="menuitemcheckbox" aria-checked="true" tabindex="-1"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-lock"/></svg>Ask before editing</button>
+  <div class="hl-menu__sep" role="separator"></div>
+  <button class="hl-menu__item is-flare" type="button" role="menuitem" tabindex="-1"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-undo"/></svg>Revert agent changes</button>
+</div>
+<div>
+  <button class="hl-btn hl-btn--line" type="button" aria-haspopup="menu" aria-controls="m2" aria-expanded="false">Open menu<svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-down"/></svg></button>
+  <div class="hl-menu" role="menu" id="m2" aria-label="Branch">
+    <button class="hl-menu__item" type="button" role="menuitem"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-branch"/></svg>New branch</button>
+    <button class="hl-menu__item" type="button" role="menuitem"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-terminal"/></svg>Open terminal here</button>
+    <div class="hl-menu__sep" role="separator"></div>
+    <button class="hl-menu__item is-flare" type="button" role="menuitem"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-trash"/></svg>Delete branch</button>
+  </div>
+</div>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

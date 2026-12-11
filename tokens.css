@@ -1,0 +1,211 @@
+/* Hardlight — generated from tokens.json */
+:root, [data-theme="glass"] {
+  --void: #070707; /* The backdrop every entity rests on (`hl-ground`): smoked, weathered glass in Glass; frosted glass in daylight in Frost. Never use it inside a slab. */
+  --glass-haze: #dbe6ea1a; /* The milky weathering on the backdrop glass and the haze under the horizon. Decorative only, never a border or fill. */
+  --slab: #0c0d0e; /* Surface of an entity (`hl-slab`): panels, editors, the composer, menus. Matte and opaque. */
+  --slab-2: #121415; /* Raised band inside a slab: slab heads, inactive tabs, user messages. */
+  --slab-3: #1a1d1f; /* Hover and pressed fill for rows, ghost buttons and menu items without selection. */
+  --well: #060708; /* Recessed ground for inputs, readouts and code wells. Darker than the slab it sits in. */
+  --edge: #23272a; /* The matte outer edge of every slab, and seams that divide a slab. Decorative: it never marks a control. */
+  --rim: #6a737a; /* Borders of controls (inputs, line buttons, switches, tags, keys): 3.0:1 or better on every ground in both themes. */
+  --ink: #edf0f0; /* Primary text on every ground in both themes (14.6:1 or better). */
+  --ink-2: #a7adb0; /* Secondary text and resting icons on every ground in both themes (7.0:1 or better). */
+  --ink-3: #878e93; /* Labels, line numbers, metadata and placeholders on every ground in both themes (4.7:1 or better). */
+  --ink-off: #3f4549; /* Disabled text and icons only. Exempt from contrast; always pair with a disabled control. */
+  --light: #a3d9e3; /* The light. Glass: a pale, low-chroma ice. Frost: the same hue, deepened so it reads in daylight. Primary action fill, selection, active indicators, the running state; also text on every ground (4.6:1 or better in both themes). */
+  --light-core: #eef9fb; /* The most intense point of a light line: the focus ring, hover on the primary button, the brightest cell of a meter. White-hot in Glass, deep teal in Frost. */
+  --light-soft: #6f9ea8; /* Light at rest: lit edges of active slabs, done steps, inactive meter ticks. 3:1 or better as a mark in both themes; text only in Glass. */
+  --light-wash: #122022; /* Selected rows, the current segment and added diff lines. Text on it is `ink` or `light`. */
+  --on-light: #061214; /* Text and icons on a `light`, `light-core`, `dusk` or `amber` fill: near-black in Glass, white in Frost (5.6:1 or better). */
+  --dusk: #8e9bbd; /* Muted evening blue. Types in code, the neutral info signal, links in running text (5.7:1 or better in both themes). Never a button fill. */
+  --amber: #f2c14e; /* Triangle signal: waiting on a person (permission gates, warnings, modified files, near-full meters). Also string literals in code. Text on every ground in both themes. */
+  --flare: #f0703a; /* Square signal: failure, removal and destructive actions. Text on every ground in both themes (4.7:1 or better). */
+  --flare-wash: #241008; /* Removed diff lines and failed rows. Text on it is `ink`, `ink-2` or `flare`. */
+  --on-flare: #170500; /* Text on a `flare` fill, for the hovered destructive button (5.8:1 or better). */
+  --halo: #a3d9e352; /* The near glow of light: inner halation in shadows and text glow. Never a fill. */
+  --halo-far: #a3d9e31c; /* The far scatter of light: outer halation, and the pools of light behind the backdrop glass. Never a fill. */
+  --flare-halo: #f0703a4d; /* Halation around flare marks: the hovered destructive button and failed steps. */
+  --amber-halo: #f2c14e3d; /* Halation around a gate that is waiting on a person. */
+  --lift: inset 0 1px 0 #ffffff0a, 0 18px 48px #000000d9; /* Every slab: a hard, unlit surface floating above the void. */
+  --lift-high: inset 0 1px 0 #ffffff0f, 0 24px 72px #000000f2, 0 0 0 1px #00000080; /* Overlays: menus, toasts, the command palette, gates. */
+  --halation-1: 0 0 0 1px #a3d9e34d, 0 0 10px #a3d9e32e; /* A lit edge: the active slab, a focused input, a hovered line button. */
+  --halation-2: 0 0 0 1px #a3d9e38c, 0 0 14px #a3d9e352, 0 0 44px #a3d9e321; /* Emissive controls: the primary button at rest, a switch thumb that is on. */
+  --halation-3: 0 0 0 1px #eef9fb, 0 0 12px #a3d9e3a6, 0 0 36px #a3d9e352, 0 0 96px #a3d9e329; /* Peak light: the primary button hovered, an ignition flash. Never at rest. */
+  --halation-flare: 0 0 0 1px #f0703a99, 0 0 14px #f0703a4d; /* A destructive button hovered, a failed step. */
+  --halation-amber: 0 0 0 1px #f2c14e80, 0 0 18px #f2c14e33; /* A gate or field waiting on a person. */
+}
+[data-theme="frost"] {
+  --void: #e6e8e7;
+  --glass-haze: #ffffff8c;
+  --slab: #fbfbfa;
+  --slab-2: #f3f4f3;
+  --slab-3: #e8ebeb;
+  --well: #eef0ef;
+  --edge: #d3d8d8;
+  --rim: #7b8489;
+  --ink: #111517;
+  --ink-2: #454d52;
+  --ink-3: #5f676c;
+  --ink-off: #b3b9bc;
+  --light: #22707f;
+  --light-core: #0c4a56;
+  --light-soft: #4f8d9a;
+  --light-wash: #deedf0;
+  --on-light: #ffffff;
+  --dusk: #47578a;
+  --amber: #8f5d00;
+  --flare: #b23f12;
+  --flare-wash: #fbe8df;
+  --on-flare: #ffffff;
+  --halo: #22707f3d;
+  --halo-far: #22707f17;
+  --flare-halo: #b23f1233;
+  --amber-halo: #8f5d0029;
+  --lift: inset 0 1px 0 #ffffffb3, 0 1px 2px #1115171a, 0 14px 36px #1115171f;
+  --lift-high: inset 0 1px 0 #ffffffcc, 0 2px 6px #1115171f, 0 22px 56px #1115172e, 0 0 0 1px #11151714;
+  --halation-1: 0 0 0 1px #22707f59, 0 0 10px #22707f29;
+  --halation-2: 0 0 0 1px #22707f99, 0 0 14px #22707f40, 0 0 40px #22707f1f;
+  --halation-3: 0 0 0 1px #0c4a56, 0 0 12px #22707f73, 0 0 36px #22707f38, 0 0 90px #22707f1f;
+  --halation-flare: 0 0 0 1px #b23f1299, 0 0 14px #b23f1238;
+  --halation-amber: 0 0 0 1px #8f5d0080, 0 0 18px #8f5d0024;
+}
+:root {
+  --space-1: 4px; /* Icon to label inside a control; between stacked labels. */
+  --space-1\.5: 6px; /* Icon to label inside buttons and tags; label to field. */
+  --space-2: 8px; /* Between chips, keys, tags and icon buttons. */
+  --space-2\.5: 10px; /* Inline padding of inputs, menu items and the composer bar. */
+  --space-3: 12px; /* The gutter: the gap of backdrop between entities, and slab head padding. */
+  --space-4: 16px; /* Padding inside a slab body; between a control and its label group. */
+  --space-5: 24px; /* Between groups inside a slab; between messages. */
+  --space-6: 32px; /* Padding of large slabs and dialogs. */
+  --space-7: 48px; /* Between sections of a page; the activity rail width. */
+  --space-8: 64px; /* Page margins on wide screens; around a hero. */
+  --r-0: 0px; /* Rows, tabs, diff lines and anything that tiles edge to edge. */
+  --r-hair: 2px; /* Small parts: tags, keycaps, switch tracks, meter cells, inline code. */
+  --r-edge: 4px; /* Controls and slabs: buttons, inputs, menus, panels, the composer. */
+  --r-frame: 6px; /* Top-level frames only: an app window, a dialog. Never deeper than one level. */
+  --dur-snap: 90ms; /* Presses, hovers, switch thumbs. */
+  --dur-sweep: 220ms; /* Menus, tabs, tooltips arriving. */
+  --dur-ignite: 520ms; /* An entity's edge tracing on when it appears (`Hardlight.ignite`). */
+  --dur-breathe: 2400ms; /* The busy signal and scanline. The only loops allowed. */
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1); /* With `dur-snap` and `dur-sweep`: hard surfaces stop dead. */
+  --ease-ignite: cubic-bezier(0.16, 1, 0.3, 1); /* With `dur-ignite`: light arrives fast and settles. */
+  --ease-breathe: cubic-bezier(0.45, 0, 0.55, 1); /* With `dur-breathe` for loops. */
+  --grain-strength: 0.16; /* Opacity of the film-grain speckle cut into the falloff of each glow: around the light button, either side of the horizon line, and in the backdrop's pools of light. Never on fills, text or matte surfaces. 0, or data-grain="off" on the root, turns it off. */
+  --font-display: "Familjen Grotesk", "Helvetica Neue", system-ui, sans-serif;
+  --font-text: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SF Mono", monospace;
+  --text-type-hero: 600 3.25rem/3.375rem var(--font-display); /* One per screen: empty states, onboarding, the wordmark. Add the `hl-glow` text glow. */
+  --text-type-title: 600 1.5rem/1.875rem var(--font-display); /* Page and dialog titles. */
+  --text-type-heading: 600 0.8125rem/1.125rem var(--font-display); /* Section heads inside a slab. Always uppercase. */
+  --text-type-label: 600 0.6875rem/0.875rem var(--font-display); /* Slab, field and signal labels and tag kinds. Always uppercase. The ink traps keep it warm at small sizes. */
+  --text-type-lede: 400 1.1875rem/1.75rem var(--font-text); /* The one introductory paragraph under a title. */
+  --text-type-body: 400 0.9375rem/1.4375rem var(--font-text); /* Running text, messages, descriptions. */
+  --text-type-control: 500 0.875rem/1.25rem var(--font-text); /* Button labels, tabs, menu items, segment labels. */
+  --text-type-small: 400 0.8125rem/1.125rem var(--font-text); /* Help text, tooltips, toasts, secondary rows. */
+  --text-type-code: 400 0.8125rem/1.25rem var(--font-mono); /* Code, diffs, file paths, token names. */
+  --text-type-data: 400 0.75rem/1rem var(--font-mono); /* Numbers beside controls: durations, counts, sizes. */
+  --text-type-readout: 300 1.875rem/2.125rem var(--font-mono); /* Instrument numbers in an `hl-readout` well, in `light` with `hl-glow`. */
+}
+.type-hero {
+  font-family: var(--font-display);
+  font-size: 3.25rem;
+  line-height: 3.375rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.type-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.type-heading {
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.type-label {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  line-height: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.type-lede {
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-body {
+  font-family: var(--font-text);
+  font-size: 0.9375rem;
+  line-height: 1.4375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-control {
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.type-small {
+  font-family: var(--font-text);
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-code {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-data {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.type-readout {
+  font-family: var(--font-mono);
+  font-size: 1.875rem;
+  line-height: 2.125rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+}
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/FamiljenGrotesk-Variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext-Variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  src: url("fonts/AtkinsonHyperlegibleMono-Variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

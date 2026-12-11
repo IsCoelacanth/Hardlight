@@ -1,0 +1,26 @@
+<!-- @dsCard group="Surfaces" height=380 subtitle="The horizon, used once: a fresh workspace with nothing running" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EmptyState preview</title>
+<style>
+.pv{padding:16px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<section class="hl-empty hl-horizon" aria-labelledby="e-t">
+  <div class="hl-horizon__sky"></div><div class="hl-horizon__floor"></div><div class="hl-horizon__line"></div>
+  <div class="hl-empty__inner">
+    <h1 class="hl-hero hl-glow" id="e-t">Start a task</h1>
+    <p>Describe the change you want. I will plan it, show you every diff and stop before anything you marked as risky.</p>
+    <div class="hl-empty__actions"><button class="hl-btn hl-btn--light is-lg" type="button">New task</button><span class="hl-kbds"><kbd class="hl-kbd">⌘</kbd><kbd class="hl-kbd">N</kbd></span></div>
+  </div>
+</section>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

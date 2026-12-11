@@ -1,0 +1,20 @@
+<!-- @dsCard group="Inputs" height=74 subtitle="The window search, centred in the title bar" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omnibar preview</title>
+<style>
+.pv{display:flex;justify-content:center;padding:20px}
+.hl-omni{width:min(420px,100%)}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<label class="hl-omni"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-search"/></svg><input type="search" aria-label="Search files, symbols and commands" placeholder="auth-migration" /><span class="hl-kbds"><kbd class="hl-kbd">⌘</kbd><kbd class="hl-kbd">K</kbd></span></label>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

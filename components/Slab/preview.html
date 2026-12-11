@@ -1,0 +1,37 @@
+<!-- @dsCard group="Surfaces" height=270 subtitle="Resting, lit, waiting and well; press Ignite to trace an edge on" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slab preview</title>
+<style>
+.pv{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px}
+.pv p{margin:0;font-size:13px;line-height:18px;color:var(--ink-2)}
+.row{grid-column:1/-1;display:flex;gap:12px;align-items:center}
+@media (max-width:680px){.pv{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+  <div class="hl-ground is-contained"></div>
+  <section class="hl-slab" id="a">
+    <header class="hl-slab__head"><span class="hl-label">Explorer</span><span class="hl-spacer"></span><button class="hl-btn hl-btn--ghost hl-btn--icon is-sm" type="button" aria-label="More" data-tip="More"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-more"/></svg></button></header>
+    <div class="hl-slab__body"><p>Resting. A matte surface with a seam of light along its top edge.</p></div>
+  </section>
+  <section class="hl-slab is-lit has-marks">
+    <header class="hl-slab__head"><span class="hl-label">Editor</span></header>
+    <div class="hl-slab__body"><p>Lit. The entity that has focus. One per window.</p></div>
+  </section>
+  <section class="hl-slab is-wait">
+    <header class="hl-slab__head"><span class="hl-signal" data-tone="wait"><i class="hl-glyph" data-tone="wait" aria-hidden="true"></i>Waiting on you</span></header>
+    <div class="hl-slab__body"><p>Waiting. The agent stopped and needs a decision.</p></div>
+  </section>
+  <div class="row"><button class="hl-btn hl-btn--line is-sm" type="button" id="go">Ignite explorer</button><div class="hl-slab is-well" style="padding:8px 12px;flex:1"><span class="hl-label">Well · recessed, no seam</span></div></div>
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  document.getElementById('go').addEventListener('click', function () { H.ignite(document.getElementById('a')); }); }
+</script>
+</body>
+</html>

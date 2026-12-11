@@ -1,0 +1,30 @@
+<!-- @dsCard group="Instruments" height=150 subtitle="Context used, as a row of light cells; amber past the warning line" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meter preview</title>
+<style>
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:24px}
+@media (max-width:600px){.pv{grid-template-columns:1fr}}
+input[type=range]{grid-column:1/-1;height:24px;accent-color:var(--light)}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-meter" data-max="128000" data-value="42100" data-warn="0.8" aria-label="Context used" id="m1">
+  <div class="hl-meter__top"><span class="hl-label">Context</span><span class="hl-meter__value"></span></div>
+</div>
+<div class="hl-meter" data-max="128000" data-value="112400" data-warn="0.8" data-cells="24" aria-label="Context used, second thread">
+  <div class="hl-meter__top"><span class="hl-label">Context</span><span class="hl-meter__value"></span></div>
+  <span class="hl-meter__hint">Near full. I will summarise older turns at 120k.</span>
+</div>
+<input type="range" min="0" max="128000" step="400" value="42100" aria-label="Try a value" id="r" />
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  var m = document.getElementById('m1').__hl; document.getElementById('r').addEventListener('input', function (e) { m.set(+e.target.value); }); }
+</script>
+</body>
+</html>

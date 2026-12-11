@@ -1,0 +1,24 @@
+<!-- @dsCard group="Overlays" height=180 subtitle="Short reports with a lit top seam; flare when something failed" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toast preview</title>
+<style>
+.pv{display:grid;gap:10px;justify-items:start;padding:20px}
+.pv .hl-toast{animation:none}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-toast" data-tone="done"><i class="hl-glyph" data-tone="done" aria-hidden="true"></i><span class="hl-toast__msg">Applied 4 changes to auth.ts</span><button class="hl-btn hl-btn--ghost is-sm" type="button">Undo</button></div>
+<div class="hl-toast" data-tone="fail"><i class="hl-glyph" data-tone="fail" aria-hidden="true"></i><span class="hl-toast__msg">2 tests failed in orders.spec.ts</span><button class="hl-btn hl-btn--ghost is-sm" type="button">Show</button></div>
+<button class="hl-btn hl-btn--line is-sm" type="button" id="go">Show a toast</button>
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  document.getElementById('go').addEventListener('click', function () { H.toast('Copied 3 lines', { action: 'Undo' }); }); }
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Inputs" height=230 subtitle="Text and code fields at rest, focused, waiting and failed" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field preview</title>
+<style>
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;padding:22px}
+@media (max-width:600px){.pv{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-field"><label class="hl-label" for="f1">Branch name</label><input class="hl-input" id="f1" value="auth-core-v2" /></div>
+<div class="hl-field"><label class="hl-label" for="f2">Token audience</label><input class="hl-input is-code" id="f2" placeholder="api://gateway" /></div>
+<div class="hl-field is-wait"><label class="hl-label" for="f3">Session TTL</label><input class="hl-input is-code" id="f3" value="86400" aria-describedby="h3" /><span class="hl-field__help" id="h3"><i class="hl-glyph" data-tone="wait" aria-hidden="true"></i>Production uses 3600. Confirm before changing.</span></div>
+<div class="hl-field is-fail"><label class="hl-label" for="f4">Issuer URL</label><input class="hl-input is-code" id="f4" value="auth.local/oauth" aria-invalid="true" aria-describedby="h4" /><span class="hl-field__help" id="h4"><i class="hl-glyph" data-tone="fail" aria-hidden="true"></i>Start the URL with https://</span></div>
+</div>
+<script>var H = window.Hardlight; if (H) { H.init(document.getElementById('root')); document.getElementById('f2').focus(); }</script>
+</body>
+</html>

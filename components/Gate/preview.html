@@ -1,0 +1,34 @@
+<!-- @dsCard group="Assistant" height=250 subtitle="The agent stops and asks; amber means it is waiting on you" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate preview</title>
+<style>
+.pv{position:relative;padding:20px}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<section class="hl-slab is-wait hl-gate" role="alertdialog" aria-labelledby="g-t" aria-describedby="g-d">
+  <header class="hl-slab__head"><i class="hl-glyph" data-tone="wait" aria-hidden="true"></i><h2 class="hl-slab__title" id="g-t">Replace RedisSessionStore with the token cache?</h2><span class="hl-spacer"></span><span class="hl-step__m">Step 5 of 6</span></header>
+  <div class="hl-slab__body">
+    <p id="g-d" style="margin:0;font-size:14px;line-height:21px;color:var(--ink-2)">You asked me to check before touching this. Production sessions stop being read once it ships.</p>
+    <div class="hl-gate__target"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-lock"/></svg><span class="hl-gate__path">src/stores/RedisSessionStore.ts</span><span class="hl-diffstat"><span class="is-add">+22</span> <span class="is-del">−61</span></span></div>
+  </div>
+  <div class="hl-gate__actions">
+    <button class="hl-btn hl-btn--light is-sm" type="button" id="ok">Allow once</button>
+    <button class="hl-btn hl-btn--line is-sm" type="button">Show diff</button>
+    <span class="hl-spacer"></span>
+    <button class="hl-btn hl-btn--ghost is-sm" type="button" id="no">Skip this step</button>
+  </div>
+</section>
+</div>
+<script>
+var H = window.Hardlight; if (H) { H.init(document.getElementById('root'));
+  document.getElementById('ok').addEventListener('click', function () { H.toast('Allowed once. Replacing RedisSessionStore', { tone: 'run' }); });
+  document.getElementById('no').addEventListener('click', function () { H.toast('Step skipped', { tone: 'info', action: 'Undo' }); }); }
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!-- @dsCard group="Surfaces" height=470 width=1040 subtitle="Entities on one ground: rail, editor and agent as separate slabs" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window preview</title>
+<style>
+.pv{padding:16px}
+.app{grid-template-rows:auto 1fr;height:420px}
+.app .hl-window__bar{justify-content:space-between}
+.app .hl-omni{width:min(360px,100%);flex:1 1 180px;max-width:360px}
+.body{display:grid;grid-template-columns:48px minmax(0,1.25fr) minmax(0,1fr);gap:12px;min-height:0}
+.ed{overflow:hidden;min-height:0}
+.ed .hl-diff{flex:1}
+.agent{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:12px;min-height:0}
+.chat{min-height:0}
+.chat .hl-slab__body{display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.chat .hl-thread{flex:1;gap:16px;font-size:14px}
+.chat .hl-msg{font-size:14px;line-height:21px}
+@media (max-width:720px){
+  .app .hl-window__bar{flex-wrap:wrap}
+  .hl-window__body.body{grid-template-columns:48px minmax(0,1fr)}
+  .hl-window__body.body>[data-pane]:not([data-active="true"]){display:none}
+}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-window app">
+  <div class="hl-ground is-contained"></div>
+  <div class="hl-window__bar"><span class="hl-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+    <label class="hl-omni"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-search"/></svg><input type="search" aria-label="Search" placeholder="auth-migration" /><span class="hl-kbds"><kbd class="hl-kbd">⌘</kbd><kbd class="hl-kbd">K</kbd></span></label>
+    <span class="hl-signal" data-tone="run"><i class="hl-glyph" data-tone="run" aria-hidden="true"></i>Agent running</span></div>
+  <div class="hl-window__body body">
+    <nav class="hl-rail" aria-label="Tools">
+      <button class="hl-rail__btn" type="button" aria-current="page" aria-label="Explorer" data-pane-target="editor"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-files"/></svg></button>
+      <button class="hl-rail__btn" type="button" aria-label="Search" data-pane-target="editor"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-search"/></svg></button>
+      <button class="hl-rail__btn" type="button" aria-label="Source control, 1 change" data-pane-target="editor"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-branch"/></svg><span class="hl-rail__badge" aria-hidden="true">1</span></button>
+      <button class="hl-rail__btn" type="button" aria-label="Run" data-pane-target="agent"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-run"/></svg></button>
+      <span class="hl-spacer"></span>
+      <button class="hl-rail__btn" type="button" aria-label="Settings"><svg class="hl-icon is-20" aria-hidden="true"><use href="#hl-i-sliders"/></svg></button>
+    </nav>
+    <section class="hl-slab ed" aria-label="Editor" data-pane="editor" data-active="true">
+      <div class="hl-tabs" role="tablist" aria-label="Open files">
+        <button class="hl-tab" type="button" role="tab" aria-selected="true"><span class="hl-tab__kind">TS</span>auth.ts<span class="hl-tab__flag" aria-hidden="true">M</span><span class="hl-sr">, modified</span></button>
+        <button class="hl-tab" type="button" role="tab" aria-selected="false"><span class="hl-tab__kind">TS</span>orders.ts</button>
+        <button class="hl-tab" type="button" role="tab" aria-selected="false"><span class="hl-tab__kind">TS</span>session.ts</button>
+      </div>
+      <div class="hl-crumbs"><span>src</span><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-right"/></svg><span>middleware</span><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-right"/></svg><span><span class="hl-tab__kind">TS</span> auth.ts</span></div>
+      <div class="hl-diff" tabindex="0" role="region" aria-label="auth.ts changes"><div class="hl-diff__row"><span class="hl-diff__n">1</span><span class="hl-diff__s" aria-hidden="true"> </span><span><span class="hl-syn-kw">import type</span> { Request, Response, NextFunction } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'express'</span></span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span><span class="hl-syn-kw">import</span> { legacySession } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'./session'</span></span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">2</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span><span class="hl-syn-kw">import</span> { verifyAccessToken } <span class="hl-syn-kw">from</span> <span class="hl-syn-str">'@auth-core/v2'</span></span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">3</span><span class="hl-diff__s" aria-hidden="true"> </span><span></span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">4</span><span class="hl-diff__s" aria-hidden="true"> </span><span><span class="hl-syn-kw">export async function</span> <span class="hl-syn-fn">authenticate</span>(req: <span class="hl-syn-type">Request</span>, res: <span class="hl-syn-type">Response</span>, next: <span class="hl-syn-type">NextFunction</span>) {</span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span>  <span class="hl-syn-kw">await</span> <span class="hl-syn-fn">legacySession</span>(req, res, () => {})</span></div>
+<div class="hl-diff__row is-del"><span class="hl-diff__n"></span><span class="hl-diff__s" aria-hidden="true">−</span><span><span class="hl-sr">Removed </span>  <span class="hl-syn-kw">if</span> (!req.session?.userId) <span class="hl-syn-kw">return</span> res.<span class="hl-syn-fn">status</span>(401).<span class="hl-syn-fn">end</span>()</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">5</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">const</span> token = <span class="hl-syn-fn">bearerFrom</span>(req)</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">6</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">if</span> (!token) <span class="hl-syn-kw">return</span> res.<span class="hl-syn-fn">status</span>(401).<span class="hl-syn-fn">end</span>()</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">7</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  <span class="hl-syn-kw">const</span> claims = <span class="hl-syn-kw">await</span> <span class="hl-syn-fn">verifyAccessToken</span>(token)</span></div>
+<div class="hl-diff__row is-add"><span class="hl-diff__n">8</span><span class="hl-diff__s" aria-hidden="true">+</span><span><span class="hl-sr">Added </span>  req.user = { id: claims.sub, scope: claims.scope }</span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">9</span><span class="hl-diff__s" aria-hidden="true"> </span><span>  <span class="hl-syn-fn">next</span>()</span></div>
+<div class="hl-diff__row"><span class="hl-diff__n">10</span><span class="hl-diff__s" aria-hidden="true"> </span><span>}</span></div></div>
+    </section>
+    <div class="agent" data-pane="agent">
+    <section class="hl-slab is-lit chat" aria-label="Agent">
+      <header class="hl-slab__head"><span class="hl-mark is-busy" aria-hidden="true"></span><span class="hl-slab__title">Migrate api-gateway</span><span class="hl-spacer"></span><span class="hl-tag is-light">Plan</span></header>
+      <div class="hl-slab__body">
+        <div class="hl-thread">
+          <div class="hl-msg hl-msg--user"><p>Finish the auth-core v2 migration. Ask me before you touch <code class="hl-code">RedisSessionStore</code>.</p></div>
+          <div class="hl-msg"><p><code class="hl-code">auth.ts</code> and <code class="hl-code">orders.ts</code> still read the cookie session.</p></div>
+          <ol class="hl-steps"><li class="hl-step" data-tone="done"><span class="hl-step__g"><i class="hl-glyph" data-tone="done" aria-hidden="true"></i></span><span>Rewrote authenticate()</span><span class="hl-step__m">+8 −4</span></li><li class="hl-step" data-tone="run" aria-current="step"><span class="hl-step__g"><i class="hl-glyph" data-tone="run" aria-hidden="true"></i></span><span>Updating orders.ts</span><span class="hl-step__m">00:06</span></li></ol>
+        </div>
+        <div class="hl-meter" data-max="128000" data-value="42100" data-cells="28" aria-label="Context used"><div class="hl-meter__top"><span class="hl-label">Context</span><span class="hl-meter__value"></span></div></div>
+      </div>
+    </section>
+    <form class="hl-composer" onsubmit="return false"><textarea class="hl-composer__input" rows="1" aria-label="Message the agent" placeholder="Chat with the agent"></textarea><div class="hl-composer__bar"><button class="hl-btn hl-btn--ghost hl-btn--icon is-sm" type="button" aria-label="Add context"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-plus"/></svg></button><span class="hl-spacer"></span><button class="hl-btn hl-btn--line is-sm" type="button"><svg class="hl-icon is-12" aria-hidden="true"><use href="#hl-i-stop"/></svg>Stop</button></div></form>
+    </div>
+  </div>
+</div>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+(function () {
+  var btns = document.querySelectorAll('.hl-rail__btn[data-pane-target]');
+  var panes = document.querySelectorAll('.hl-window__body [data-pane]');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var target = b.getAttribute('data-pane-target');
+      btns.forEach(function (x) { x.removeAttribute('aria-current'); });
+      b.setAttribute('aria-current', 'page');
+      panes.forEach(function (p) {
+        if (p.getAttribute('data-pane') === target) p.setAttribute('data-active', 'true');
+        else p.removeAttribute('data-active');
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

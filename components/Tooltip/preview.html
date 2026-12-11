@@ -1,0 +1,23 @@
+<!-- @dsCard group="Overlays" height=110 subtitle="One line, optional keys; hover or focus the buttons" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tooltip preview</title>
+<style>
+.pv{display:flex;gap:40px;align-items:end;padding:22px 24px}
+.st{position:relative;display:grid;justify-items:start;gap:8px}
+.st .hl-tip{position:static;animation:none}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="st"><span class="hl-tip" role="tooltip">Stop the agent <kbd class="hl-kbd">Esc</kbd></span><button class="hl-btn hl-btn--line hl-btn--icon is-sm" type="button" aria-label="Stop"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-stop"/></svg></button></div>
+<button class="hl-btn hl-btn--ghost hl-btn--icon" type="button" aria-label="History" data-tip="History"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-clock"/></svg></button>
+<button class="hl-btn hl-btn--ghost hl-btn--icon" type="button" aria-label="Open terminal" data-tip="Open terminal" data-tip-kbd="⌃ `"><svg class="hl-icon" aria-hidden="true"><use href="#hl-i-terminal"/></svg></button>
+</div><script>
+var H = window.Hardlight; if (H) H.init(document.getElementById('root'));
+</script>
+</body>
+</html>

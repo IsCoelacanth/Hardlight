@@ -1,0 +1,38 @@
+<!-- @dsCard group="Foundations" height=300 subtitle="The one backdrop: weathered glass, light pools, and the horizon" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ground preview</title>
+<style>
+.pv{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;padding:16px}
+.box{position:relative;height:264px;border:1px solid var(--edge);border-radius:var(--r-frame);overflow:hidden}
+.st{position:absolute;inset:0;grid-template-columns:44px 1fr 1fr;grid-template-rows:1fr 72px;gap:12px;padding:20px}
+.st .hl-slab{padding:10px}
+.tall{grid-row:span 2}
+.hz{height:100%}
+.hz .cap{position:absolute;left:16px;bottom:14px;z-index:2}
+.cap{display:block}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="box">
+  <div class="hl-ground is-contained"></div>
+  <div class="hl-stage st">
+    <div class="hl-slab tall"></div>
+    <div class="hl-slab is-lit"><span class="hl-label">Entity · lit</span></div>
+    <div class="hl-slab"><span class="hl-label">Entity</span></div>
+    <div class="hl-slab" style="grid-column:span 2"><span class="hl-label">Entity · gutter space-3</span></div>
+  </div>
+</div>
+<div class="box hl-horizon hz">
+  <div class="hl-horizon__sky"></div>
+  <div class="hl-horizon__floor"></div>
+  <div class="hl-horizon__line"></div>
+  <span class="hl-label cap">Horizon · empty states only</span>
+</div>
+</div>
+</body>
+</html>

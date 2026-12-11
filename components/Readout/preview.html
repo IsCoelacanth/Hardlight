@@ -1,0 +1,23 @@
+<!-- @dsCard group="Instruments" height=120 subtitle="Instrument numbers in a scanlined well" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readout preview</title>
+<style>
+.pv{display:flex;flex-wrap:wrap;gap:16px;padding:22px;align-items:start}
+</style>
+</head>
+<body>
+<div id="root" class="pv">
+<div class="hl-readout" role="timer" aria-live="off" aria-labelledby="rl"><span class="hl-label" id="rl">Elapsed</span><span class="hl-readout__v" id="t">00:06.4</span></div>
+<div class="hl-readout"><span class="hl-label">Tokens out</span><span class="hl-readout__v">2,318</span></div>
+<div class="hl-readout"><span class="hl-label">Latency</span><span class="hl-readout__v">184<span class="hl-readout__u">MS</span></span></div>
+</div>
+<script>
+(function () { var s = 6.4, el = document.getElementById('t');
+  setInterval(function () { if (window.Hardlight && window.Hardlight.reducedMotion()) return; s += 0.1; var m = Math.floor(s / 60), r = (s % 60).toFixed(1); el.textContent = (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }, 100); })();
+</script>
+</body>
+</html>
