@@ -1,10 +1,10 @@
-Hardlight is a design language for agentic tools. It sits where a Bauhaus workshop meets a film set lit for night. Every surface is a matte, hard-edged slab resting on one pane of smoked, weathered glass, and every signal is light. The type is human and the light is pale, so the machine reads as a calm colleague rather than a costume. It looks forward with optimism: the light means the machine is working for you.
+Hardlight is a design language for agentic tools. It sits where a Bauhaus workshop meets a film set lit for night. Every surface is a matte, hard-edged slab resting on black satin, and every signal is light. The type is human and the light is pale, so the machine reads as a calm colleague rather than a costume. It looks forward with optimism: the light means the machine is working for you.
 
 ## Six rules
 
-- **One ground, many entities.** Every screen has one backdrop: weathered glass (`hl-ground`, on `void`). Everything people work with sits on it as a separate slab (`hl-slab`), with a `space-3` gutter of backdrop between every pair. Never nest slabs, and never let two slabs touch.
+- **One ground, many entities.** Every screen has one backdrop: black satin (`hl-ground`, on `void`), with no grain, scratches or horizon. Everything people work with sits on it as a separate slab (`hl-slab`), with a `space-3` gutter of backdrop between every pair. Never nest slabs, and never let two slabs touch.
 - **Surfaces are matte, signals are light.** Slabs are matte (`slab`, `slab-2`, `slab-3`: graphite in Glass, paper in Frost) and cast uncoloured `lift` shadows. Only things that mean something emit light: the primary action, the current selection, the running agent, a lit edge. If it glows, it is alive or it is the answer.
-- **Light halates.** Emissive things bleed past their edges: `halation-1` for a lit edge, `halation-2` at rest on the light button, `halation-3` only on hover or ignition. Text glows only in display sizes and readouts (`hl-glow`). Halation is always coloured and has no offset; where it fades off, it carries a faint film grain, so light looks photographed rather than rendered.
+- **Light halates.** Emissive things bleed past their edges: `halation-1` for a lit edge, `halation-2` at rest on the light button, `halation-3` only on hover or ignition. Text glows only in display sizes and readouts (`hl-glow`). Halation is always coloured and has no offset; where it fades off around the light button, it carries a faint film grain, so light looks photographed rather than rendered.
 - **Hard edges, barely rounded.** Corners are `r-hair` (2px) on small parts, `r-edge` (4px) on controls and slabs, and `r-frame` (6px) only on the outermost window. No pills and no soft cards. Circles are reserved for signals.
 - **Three shapes carry state.** The Bauhaus primaries become the signals: a circle of `light` for the machine at work, a triangle of `amber` for anything waiting on a person, and a square of `flare` for failure and removal. Every shape comes with a word.
 - **Contrast before glow.** Every text colour clears 4.5:1 on the grounds its token names. Control borders use `rim` (3:1 or better). Focus is a solid 2px `light-core` ring at a 2px offset. Glow is never the only way to see something.
@@ -20,7 +20,7 @@ Hardlight is a design language for agentic tools. It sits where a Bauhaus worksh
 
 ## Colour
 
-- There are two themes. **Glass** (`glass`, the default) is night: smoked glass, matte graphite slabs, pale ice light. **Frost** (`frost`) is the same room by day: frosted glass, paper-white slabs, and the light deepened to a teal that still halates. Set `data-theme` on the root element, or call `Hardlight.theme.set('system')` to follow the device.
+- There are two themes. **Glass** (`glass`, the default) is night: black satin, matte graphite slabs, pale ice light. **Frost** (`frost`) is the same room by day: pearl satin, paper-white slabs, and the light deepened to a teal that still halates. Set `data-theme` on the root element, or call `Hardlight.theme.set('system')` to follow the device.
 - Write every colour as a token and both themes follow. In Frost, `on-light` and `on-flare` turn white, `light-core` becomes the deepest teal rather than the brightest white, and lift shadows soften to graphite. Never branch on the theme in component CSS except for the backdrop texture, which bundle.css already handles.
 - Grounds, from back to front: `void` (the backdrop), `slab` (entities), `slab-2` (heads and raised bands), `slab-3` (hover), `well` (recesses for inputs and readouts).
 - Text: `ink` for primary text, `ink-2` for secondary text and resting icons, `ink-3` for labels, line numbers and placeholders. `ink-off` is only for disabled controls.
@@ -28,7 +28,7 @@ Hardlight is a design language for agentic tools. It sits where a Bauhaus worksh
 - `dusk` is a muted evening blue: types in code, the neutral info signal and links. It is never a button. Blue never fills a region; the grounds are neutral graphite.
 - `amber` means a person is needed. `flare` means failure or destruction. Their washes (`flare-wash`) tint rows. Their halos (`amber-halo`, `flare-halo`) are only for halation.
 - `edge` draws the matte outer edge of slabs and seams within them. It is decorative. `rim` is the border of anything you can operate.
-- `halo` and `halo-far` are for glows only, never for fills. `glass-haze` is the milky weathering on the backdrop and under the horizon.
+- `halo` and `halo-far` are for glows only, never for fills. `glass-haze` is only the haze under the optional horizon.
 
 ## Type
 
@@ -43,7 +43,7 @@ Hardlight is a design language for agentic tools. It sits where a Bauhaus worksh
 - Spacing is on a 4px base, with two half-steps (`space-1.5`, `space-2.5`) for the insides of controls. Use `space-2` between chips and keys, `space-3` as the gutter between entities and for slab head padding, `space-4` inside slab bodies, `space-5` between groups and messages, and `space-6` for large slab padding.
 - Radius follows size: `r-hair` for tags, keys, meter cells and switch tracks, `r-edge` for controls and slabs, and `r-frame` only for the window. Rows, tabs and diff lines are square (`r-0`).
 - Depth has four levels, from back to front:
-  0. Ground: `void` behind weathered glass.
+  0. Ground: satin over `void`.
   1. Slab: `slab` with `lift`.
   2. Lit slab: adds `halation-1` and a bright seam. One per window.
   3. Overlay: menus, toasts and gates use `lift-high`.

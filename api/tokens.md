@@ -63,8 +63,8 @@ color: #070707;
 
 | token | glass | frost | usage |
 | --- | --- | --- | --- |
-| `--void` | #070707 | #e6e8e7 | The backdrop every entity rests on (`hl-ground`): smoked, weathered glass in Glass; frosted glass in daylight in Frost. Never use it inside a slab. |
-| `--glass-haze` | #dbe6ea1a | #ffffff8c | The milky weathering on the backdrop glass and the haze under the horizon. Decorative only, never a border or fill. |
+| `--void` | #070707 | #e6e8e7 | The backdrop every entity rests on (`hl-ground`): black satin in Glass; pearl satin in Frost. Never use it inside a slab. |
+| `--glass-haze` | #dbe6ea1a | #ffffff8c | The haze under the optional horizon (`hl-horizon`). Decorative only, never a border or fill. |
 | `--slab` | #0c0d0e | #fbfbfa | Surface of an entity (`hl-slab`): panels, editors, the composer, menus. Matte and opaque. |
 | `--well` | #060708 | #eef0ef | Recessed ground for inputs, readouts and code wells. Darker than the slab it sits in. |
 | `--edge` | #23272a | #d3d8d8 | The matte outer edge of every slab, and seams that divide a slab. Decorative: it never marks a control. |
@@ -257,4 +257,4 @@ Texture laid over light. Plain numbers, read by bundle.css.
 
 | token | value | usage |
 | --- | --- | --- |
-| `--grain-strength` | 0.16 | Opacity of the film-grain speckle cut into the falloff of each glow: around the light button, either side of the horizon line, and in the backdrop's pools of light. Never on fills, text or matte surfaces. 0, or data-grain="off" on the root, turns it off. |
+| `--grain-strength` | 0.16 | Opacity of the film-grain speckle cut into the falloff of each glow: around the light button, and either side of the horizon line where one is used. Never on the backdrop, fills, text or matte surfaces. 0, or data-grain="off" on the root, turns it off. |

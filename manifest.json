@@ -45,7 +45,7 @@
     {
       "name": "Ground",
       "group": "Foundations",
-      "summary": "The one backdrop every entity floats on: a pane of smoked, weathered glass over void, with two pools of halo-far light behind it."
+      "summary": "The one backdrop every entity floats on: black satin over void, with a few long, soft folds and no grain."
     },
     {
       "name": "Slab",
@@ -60,7 +60,7 @@
     {
       "name": "EmptyState",
       "group": "Surfaces",
-      "summary": "The one scenic moment: a hero title over the horizon, for a workspace with nothing running yet."
+      "summary": "The one scenic moment: a hero title on a closer fold of satin, for a workspace with nothing running yet."
     },
     {
       "name": "Button",

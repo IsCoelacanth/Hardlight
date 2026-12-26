@@ -2,8 +2,7 @@
 
 /* ---------- Base ---------- */
 :root, [data-theme="glass"] {
-  --hl-tex-scratches: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1280' height='1280'%3E%3Cg stroke='white' stroke-width='0.7' stroke-linecap='round' fill='none'%3E%3Cpath d='M818 32L739 -30' stroke-opacity='0.068'/%3E%3Cpath d='M866 1142L917 1171' stroke-opacity='0.036'/%3E%3Cpath d='M280 647L324 660' stroke-opacity='0.064'/%3E%3Cpath d='M698 282L644 121' stroke-opacity='0.035'/%3E%3Cpath d='M1031 894L1143 923' stroke-opacity='0.078'/%3E%3Cpath d='M431 119L467 168' stroke-opacity='0.062'/%3E%3Cpath d='M1033 934L1009 778' stroke-opacity='0.052'/%3E%3Cpath d='M707 1062L807 1206' stroke-opacity='0.061'/%3E%3Cpath d='M902 59L985 93' stroke-opacity='0.039'/%3E%3Cpath d='M298 129L250 40' stroke-opacity='0.051'/%3E%3Cpath d='M474 268L524 353' stroke-opacity='0.064'/%3E%3Cpath d='M780 219L973 271' stroke-opacity='0.052'/%3E%3Cpath d='M1267 819L1197 672' stroke-opacity='0.073'/%3E%3Cpath d='M993 293L1036 312' stroke-opacity='0.047'/%3E%3Cpath d='M270 1207L483 1301' stroke-opacity='0.064'/%3E%3Cpath d='M506 1171L399 1079' stroke-opacity='0.046'/%3E%3C/g%3E%3C/svg%3E");
-  --hl-tex-streaks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09 0.0024' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9  0 0 0 0 0.95  0 0 0 0 1  0 0 0 0.9 -0.55'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");
+  --hl-satin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='xMidYMid slice'%3E%3Cfilter id='a' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Cfilter id='b' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='62'/%3E%3C/filter%3E%3Cfilter id='c' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='34'/%3E%3C/filter%3E%3Cfilter id='d' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='19'/%3E%3C/filter%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='0' x2='1600' y1='0' y2='0'%3E%3Cstop stop-color='%23fff' stop-opacity='.55'/%3E%3Cstop offset='.3' stop-color='%23fff'/%3E%3Cstop offset='.62' stop-color='%23fff' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.9'/%3E%3C/linearGradient%3E%3Cg fill='none'%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.118' filter='url(%23b)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(16 -46)' stroke='%23000' stroke-width='74' stroke-opacity='0.750' filter='url(%23c)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.067' filter='url(%23d)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.108' filter='url(%23a)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.094' filter='url(%23b)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(16 -46)' stroke='%23000' stroke-width='74' stroke-opacity='0.600' filter='url(%23c)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.054' filter='url(%23d)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.086' filter='url(%23a)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.077' filter='url(%23b)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(16 -46)' stroke='%23000' stroke-width='74' stroke-opacity='0.488' filter='url(%23c)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.044' filter='url(%23d)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.070' filter='url(%23a)'/%3E%3C/g%3E%3C/svg%3E");
   --hl-tex-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.16 -0.04'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
   --hl-tex-fog: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0125' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.86  0 0 0 0 0.9  0 0 0 0 0.92  0 0 0 0.34 -0.15'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");
   --hl-tex-floor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0028 0.11' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9  0 0 0 0 0.95  0 0 0 0 1  0 0 0 1.1 -0.66'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");
@@ -59,27 +58,19 @@ input, textarea { caret-color: var(--light); }
   outline-offset: 2px;
 }
 
-/* ---------- Ground: the one backdrop, weathered glass ---------- */
-/* Layers, front to back: hairline scratches, rain streaks, fine grain, milky weathering, two pools of light behind the glass, the void. */
+/* ---------- Ground: the one backdrop, black satin ---------- */
+/* Long, soft folds over the void: a thin highlight, a slow fall-off below it and shade above it. No grain, scratches or tint. */
 .hl-ground {
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
   contain: strict;
-  background-color: var(--void);
-  background-image:
-    var(--hl-tex-scratches),
-    var(--hl-tex-streaks),
-    var(--hl-tex-grain),
-    var(--hl-tex-fog),
-    radial-gradient(48% 42% at 76% 4%, var(--halo-far), transparent 74%),
-    radial-gradient(38% 36% at 8% 100%, var(--halo-far), transparent 72%);
-  background-size: 1280px 1280px, 720px 720px, 220px 220px, 960px 960px, 100% 100%, 100% 100%;
-}
-.hl-ground::after {
-  content: ""; position: absolute; inset: 0;
-  background: radial-gradient(120% 95% at 50% 40%, transparent 40%, color-mix(in srgb, var(--void) 85%, transparent) 100%);
+  background: linear-gradient(color-mix(in srgb, var(--void) 45%, transparent) 0 0), var(--hl-satin) 50% 50% / 100% 100% no-repeat, var(--void);
 }
 .hl-ground.is-contained { position: absolute; }
 
+/* The same cloth, closer to the light. For one scenic surface: an empty state, sign-in or onboarding. */
+.hl-satin, .hl-empty { background: var(--hl-satin) 20% 45% / 150% 170% no-repeat, var(--void); }
+
+/* Opt-in only: never part of a component or a page unless someone asks for it. */
 .hl-horizon { position: relative; overflow: hidden; background: var(--void); }
 .hl-horizon__sky {
   position: absolute; inset: 0 0 38% 0;
@@ -678,7 +669,7 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
 
 /* ---------- Empty state ---------- */
 .hl-empty { container-type: inline-size; position: relative; display: grid; place-items: center; min-height: 340px; padding: var(--space-7) var(--space-6); text-align: center; border-radius: var(--r-edge); border: 1px solid var(--edge); }
-.hl-empty__inner { position: relative; z-index: 2; display: grid; justify-items: center; gap: var(--space-3); max-width: 520px; margin-bottom: 14%; }
+.hl-empty__inner { position: relative; z-index: 2; display: grid; justify-items: center; gap: var(--space-3); max-width: 520px; }
 .hl-empty__inner p { margin: 0; color: var(--ink-2); font: var(--text-type-body); text-wrap: pretty; max-width: 44ch; }
 .hl-empty__actions { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-2); font-size: 0.8125rem; color: var(--ink-3); }
 .hl-composer__attach { padding-bottom: 2px; }
@@ -687,9 +678,11 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
 .hl-gate__target { flex-wrap: wrap; }
 .hl-gate__path { flex: 1 1 160px; min-width: 0; overflow-wrap: anywhere; }
 .hl-glyph[data-tone="run"] { margin: 0 3px; }
+.hl-empty.hl-horizon { background: var(--void); }
+.hl-empty.hl-horizon .hl-empty__inner { margin-bottom: 14%; }
 .hl-empty .hl-hero { font-size: clamp(1.75rem, 8cqi, 2.75rem); line-height: 1.1; }
 @container (max-width: 560px) {
-  .hl-empty__inner { margin-bottom: 42%; }
+  .hl-empty.hl-horizon .hl-empty__inner { margin-bottom: 42%; }
   .hl-empty .hl-horizon__line, .hl-empty .hl-horizon__floor { top: 74%; }
   .hl-empty .hl-horizon__sky { inset: 0 0 26% 0; }
 }
@@ -697,22 +690,11 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
 /* ---------- Frost: the light theme ---------- */
 [data-theme="frost"] {
   color-scheme: light;
-  --hl-tex-scratches: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1280' height='1280'%3E%3Cg stroke='%23111517' stroke-width='0.7' stroke-linecap='round' fill='none'%3E%3Cpath d='M818 32L739 -30' stroke-opacity='0.068'/%3E%3Cpath d='M866 1142L917 1171' stroke-opacity='0.036'/%3E%3Cpath d='M280 647L324 660' stroke-opacity='0.064'/%3E%3Cpath d='M698 282L644 121' stroke-opacity='0.035'/%3E%3Cpath d='M1031 894L1143 923' stroke-opacity='0.078'/%3E%3Cpath d='M431 119L467 168' stroke-opacity='0.062'/%3E%3Cpath d='M1033 934L1009 778' stroke-opacity='0.052'/%3E%3Cpath d='M707 1062L807 1206' stroke-opacity='0.061'/%3E%3Cpath d='M902 59L985 93' stroke-opacity='0.039'/%3E%3Cpath d='M298 129L250 40' stroke-opacity='0.051'/%3E%3Cpath d='M474 268L524 353' stroke-opacity='0.064'/%3E%3Cpath d='M780 219L973 271' stroke-opacity='0.052'/%3E%3Cpath d='M1267 819L1197 672' stroke-opacity='0.073'/%3E%3Cpath d='M993 293L1036 312' stroke-opacity='0.047'/%3E%3Cpath d='M270 1207L483 1301' stroke-opacity='0.064'/%3E%3Cpath d='M506 1171L399 1079' stroke-opacity='0.046'/%3E%3C/g%3E%3C/svg%3E");
-  --hl-tex-streaks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.09 0.0024' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.5 -0.31'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");
+  --hl-satin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='xMidYMid slice'%3E%3Cfilter id='a' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Cfilter id='b' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='62'/%3E%3C/filter%3E%3Cfilter id='c' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='34'/%3E%3C/filter%3E%3Cfilter id='d' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='19'/%3E%3C/filter%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='0' x2='1600' y1='0' y2='0'%3E%3Cstop stop-color='%23fff' stop-opacity='.55'/%3E%3Cstop offset='.3' stop-color='%23fff'/%3E%3Cstop offset='.62' stop-color='%23fff' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.9'/%3E%3C/linearGradient%3E%3Cg fill='none'%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.700' filter='url(%23b)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(16 -46)' stroke='%23111517' stroke-width='74' stroke-opacity='0.000' filter='url(%23c)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.465' filter='url(%23d)'/%3E%3Cpath d='M-120 330C240 380 520 560 900 640S1420 760 1760 900' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.750' filter='url(%23a)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.560' filter='url(%23b)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(16 -46)' stroke='%23111517' stroke-width='74' stroke-opacity='0.000' filter='url(%23c)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.372' filter='url(%23d)'/%3E%3Cpath d='M420 -140C700 10 960 60 1200 210S1560 420 1760 470' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.600' filter='url(%23a)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(-22 78)' stroke='url(%23g)' stroke-width='150' stroke-opacity='0.455' filter='url(%23b)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(16 -46)' stroke='%23111517' stroke-width='74' stroke-opacity='0.000' filter='url(%23c)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' transform='translate(-7 24)' stroke='url(%23g)' stroke-width='44' stroke-opacity='0.302' filter='url(%23d)'/%3E%3Cpath d='M-120 830C160 850 420 930 640 1120' stroke='url(%23g)' stroke-width='13' stroke-opacity='0.488' filter='url(%23a)'/%3E%3C/g%3E%3C/svg%3E");
   --hl-tex-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.12 -0.03'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
   --hl-tex-fog: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0125' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.2 -0.08'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");
   --hl-tex-floor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0028 0.11' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.6 -0.36'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");
 }
-[data-theme="frost"] .hl-ground {
-  background-image:
-    var(--hl-tex-scratches),
-    var(--hl-tex-streaks),
-    var(--hl-tex-grain),
-    var(--hl-tex-fog),
-    radial-gradient(48% 42% at 76% 4%, color-mix(in srgb, var(--slab) 85%, transparent), transparent 74%),
-    radial-gradient(38% 36% at 8% 100%, color-mix(in srgb, var(--slab) 70%, transparent), transparent 72%);
-}
-[data-theme="frost"] .hl-ground::after { background: radial-gradient(120% 95% at 50% 40%, transparent 45%, color-mix(in srgb, var(--ink) 6%, transparent) 100%); }
 [data-theme="frost"] .hl-horizon__sky {
   background-image:
     radial-gradient(60% 90% at 50% 100%, color-mix(in srgb, var(--slab) 90%, transparent), transparent 70%),
@@ -726,7 +708,7 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
 /* ---------- Grain: only where halation fades off ---------- */
 /* A fine, dense dither of light-core (drawn at 2x, shown at half size), cut to the outer ring of each glow. It sits behind the emitter, so fills, text and matte
    surfaces stay clean; you only find it in the falloff, as on film. Strength: grain-strength. */
-.hl-btn--light::before, .hl-horizon__line::before, .hl-ground::before {
+.hl-btn--light::before, .hl-horizon__line::before {
   content: ""; position: absolute; pointer-events: none;
   background: var(--light-core);
   opacity: var(--grain-strength, 0.16);
@@ -749,14 +731,7 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
           mask-image: var(--hl-tex-dither), linear-gradient(transparent, black 30%, transparent 47%, transparent 53%, black 70%, transparent);
   -webkit-mask-size: 160px 160px, 100% 100%; mask-size: 160px 160px, 100% 100%;
 }
-.hl-ground::before {
-  inset: 0; opacity: calc(var(--grain-strength, 0.16) * 0.6);
-  -webkit-mask-image: var(--hl-tex-dither), radial-gradient(48% 42% at 76% 4%, black, transparent 74%), radial-gradient(38% 36% at 8% 100%, black, transparent 72%);
-          mask-image: var(--hl-tex-dither), radial-gradient(48% 42% at 76% 4%, black, transparent 74%), radial-gradient(38% 36% at 8% 100%, black, transparent 72%);
-  -webkit-mask-size: 160px 160px, 100% 100%, 100% 100%; mask-size: 160px 160px, 100% 100%, 100% 100%;
-  -webkit-mask-composite: source-in, source-over; mask-composite: intersect, add;
-}
-[data-grain="off"] .hl-btn--light::before, [data-grain="off"] .hl-horizon__line::before, [data-grain="off"] .hl-ground::before { content: none; }
+[data-grain="off"] .hl-btn--light::before, [data-grain="off"] .hl-horizon__line::before { content: none; }
 
 /* ---------- Responsive, touch & forced-colors ---------- */
 @media (max-width: 720px) {
@@ -775,23 +750,6 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
   .hl-rail__btn { width: 44px; height: 44px; }
   .hl-tag__x { min-width: 44px; min-height: 44px; margin: -12px -12px -12px -6px; }
   .hl-tab__close::before { inset: -14px; }
-}
-
-@media (max-width: 720px), (pointer: coarse) {
-  .hl-ground {
-    background-image:
-      var(--hl-tex-scratches),
-      radial-gradient(48% 42% at 76% 4%, var(--halo-far), transparent 74%),
-      radial-gradient(38% 36% at 8% 100%, var(--halo-far), transparent 72%);
-    background-size: 1280px 1280px, 100% 100%, 100% 100%;
-  }
-  [data-theme="frost"] .hl-ground {
-    background-image:
-      var(--hl-tex-scratches),
-      radial-gradient(48% 42% at 76% 4%, color-mix(in srgb, var(--slab) 85%, transparent), transparent 74%),
-      radial-gradient(38% 36% at 8% 100%, color-mix(in srgb, var(--slab) 70%, transparent), transparent 72%);
-  }
-  .hl-ground::before { content: none; }
 }
 
 @media (hover: none) {

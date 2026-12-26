@@ -1,6 +1,6 @@
 # Composition
 
-The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, light seen through old glass, and a retro-futurist instrument panel.
+The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, light falling on black satin, and a retro-futurist instrument panel.
 
 ## Entities on one ground
 
@@ -15,16 +15,17 @@ The page is a field, and the entities are objects placed on it. This comes from 
 - Primary forms carry meaning: the circle, the triangle and the square (see Signal). Do not use them as decoration elsewhere.
 - Registration marks (`has-marks`) can frame one hero slab per screen.
 
-## Retro-futurism and weathered glass
+## Retro-futurism and satin
 
-- The horizon (`hl-horizon`) is the one scenic element: a line of light over wet glass, no grid. Use it for empty states, sign-in and onboarding, with a `hero` title above the line.
+- Satin is the one scenic element: black cloth with a few long folds. The ground wears it dimmed, and an empty state, sign-in or onboarding screen may wear a closer fold (`hl-satin`) behind a `hero` title.
+- The horizon (`hl-horizon`) is optional and never a default. Don't add it, or any grain or scratch texture, unless someone asks for it.
 - Instruments (`hl-readout`, `hl-meter`, `hl-scan`) give the machine a dashboard. Use them for live numbers only.
 - Keep the optimism: pale light, open space and clear numbers. Avoid dystopian clichés such as glitch effects, red alarms, noise and fake terminals.
 
 ## What Hardlight is not
 
-- No glassmorphism and no blur behind surfaces. The glass is the ground, not the slabs: slabs stay opaque and matte.
-- No gradients on surfaces. Gradients exist only inside light: seams, sweeps and the horizon.
+- No glassmorphism and no blur behind surfaces. Slabs stay opaque and matte.
+- No gradients on surfaces. Gradients exist only inside light (seams and sweeps) and in the satin of the ground.
 - No pills, no rounded cards, and no bar down one side of a box. Diff rows are the one exception, because they are square and tile edge to edge.
 - No labels above headings. A heading carries itself.
 - No neon rainbow. Only `light` glows, with `amber` and `flare` as signals. Blue never fills a region.

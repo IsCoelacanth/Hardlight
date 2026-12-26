@@ -1,7 +1,7 @@
 /* Hardlight — generated from tokens.json */
 :root, [data-theme="glass"] {
-  --void: #070707; /* The backdrop every entity rests on (`hl-ground`): smoked, weathered glass in Glass; frosted glass in daylight in Frost. Never use it inside a slab. */
-  --glass-haze: #dbe6ea1a; /* The milky weathering on the backdrop glass and the haze under the horizon. Decorative only, never a border or fill. */
+  --void: #070707; /* The backdrop every entity rests on (`hl-ground`): black satin in Glass; pearl satin in Frost. Never use it inside a slab. */
+  --glass-haze: #dbe6ea1a; /* The haze under the optional horizon (`hl-horizon`). Decorative only, never a border or fill. */
   --slab: #0c0d0e; /* Surface of an entity (`hl-slab`): panels, editors, the composer, menus. Matte and opaque. */
   --slab-2: #121415; /* Raised band inside a slab: slab heads, inactive tabs, user messages. */
   --slab-3: #1a1d1f; /* Hover and pressed fill for rows, ghost buttons and menu items without selection. */
@@ -91,7 +91,7 @@
   --ease-snap: cubic-bezier(0.2, 0, 0, 1); /* With `dur-snap` and `dur-sweep`: hard surfaces stop dead. */
   --ease-ignite: cubic-bezier(0.16, 1, 0.3, 1); /* With `dur-ignite`: light arrives fast and settles. */
   --ease-breathe: cubic-bezier(0.45, 0, 0.55, 1); /* With `dur-breathe` for loops. */
-  --grain-strength: 0.16; /* Opacity of the film-grain speckle cut into the falloff of each glow: around the light button, either side of the horizon line, and in the backdrop's pools of light. Never on fills, text or matte surfaces. 0, or data-grain="off" on the root, turns it off. */
+  --grain-strength: 0.16; /* Opacity of the film-grain speckle cut into the falloff of each glow: around the light button, and either side of the horizon line where one is used. Never on the backdrop, fills, text or matte surfaces. 0, or data-grain="off" on the root, turns it off. */
   --font-display: "Familjen Grotesk", "Helvetica Neue", system-ui, sans-serif;
   --font-text: "Atkinson Hyperlegible Next", system-ui, sans-serif;
   --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SF Mono", monospace;
