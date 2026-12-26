@@ -206,16 +206,17 @@ input, textarea { caret-color: var(--light); }
 .hl-btn--light:hover { background: var(--light-core); box-shadow: var(--halation-3); }
 
 .hl-btn--line { border-color: var(--rim); color: var(--ink); }
-.hl-btn--line:hover { border-color: var(--light); color: var(--light-core); }
+.hl-btn--line:hover { border-color: var(--light); color: var(--light-core); box-shadow: var(--halation-1); text-shadow: 0 0 8px var(--halo); }
 
-/* ---------- Satin: a button that gives under the finger ---------- */
+/* ---------- Satin: optional, for a control that gives under the finger ---------- */
+/* Opt-in only: add `hl-satin` to a line button or another transparent control. No component has it by default. */
 /* Nothing at rest. `--hl-press` is how deep the finger is: 0 at rest, 1 on hover, 2 on click.
    Layers, front to back: the hollow, the lip of cloth pushed up round it, creases pulled towards it, the sheet.
    bundle.js sets `--hl-px` and `--hl-py` to the pointer; without it the dent sits in the middle. */
 @property --hl-press { syntax: "<number>"; inherits: false; initial-value: 0; }
 :root, [data-theme="glass"] { --hl-satin-lit: 255 255 255; --hl-satin-shade: 0 0 0; --hl-satin-hollow: 0 0 0; --hl-satin-lift: 0.8; --hl-satin-depth: 1; }
 [data-theme="frost"] { --hl-satin-lit: 255 255 255; --hl-satin-shade: 17 21 23; --hl-satin-hollow: 206 210 209; --hl-satin-lift: 3; --hl-satin-depth: 0.3; }
-.hl-satin, .hl-btn--line {
+.hl-satin {
   --hl-press: 0;
   --l: calc(var(--hl-press) * var(--hl-satin-lift)); --d: calc(var(--hl-press) * var(--hl-satin-depth));
   --at: var(--hl-px, 50%) var(--hl-py, 50%);
@@ -230,10 +231,10 @@ input, textarea { caret-color: var(--light); }
     linear-gradient(rgb(var(--hl-satin-lit) / calc(0.05 * var(--l))) 0 0);
   box-shadow: inset 0 calc(1px * var(--hl-press)) calc(5px * var(--hl-press)) rgb(var(--hl-satin-shade) / calc(0.4 * var(--d)));
 }
-.hl-btn--line.is-sm { --s: 0.62; }
-.hl-satin { transition: --hl-press var(--dur-sweep) var(--ease-snap); }
-.hl-satin:hover, .hl-btn--line:hover { --hl-press: 1; }
-.hl-satin:active, .hl-btn--line:active { --hl-press: 2; transition-duration: var(--dur-snap); }
+.hl-satin.is-sm { --s: 0.62; }
+.hl-satin:not(.hl-btn) { transition: --hl-press var(--dur-sweep) var(--ease-snap); }
+.hl-satin:hover { --hl-press: 1; }
+.hl-satin:active { --hl-press: 2; transition-duration: var(--dur-snap); }
 
 .hl-btn--ghost { color: var(--ink-2); }
 .hl-btn--ghost:hover { background: var(--slab-3); color: var(--ink); }

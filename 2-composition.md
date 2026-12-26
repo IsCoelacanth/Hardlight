@@ -1,6 +1,6 @@
 # Composition
 
-The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, a button that gives like satin, and a retro-futurist instrument panel.
+The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, open black space, and a retro-futurist instrument panel.
 
 ## Entities on one ground
 
@@ -25,7 +25,7 @@ The page is a field, and the entities are objects placed on it. This comes from 
 ## What Hardlight is not
 
 - No glassmorphism and no blur behind surfaces. Slabs stay opaque and matte.
-- No gradients on surfaces. Gradients exist only inside light (seams and sweeps) and in the satin of a button under the pointer.
+- No gradients on surfaces. Gradients exist only inside light (seams and sweeps) and in optional satin (`hl-satin`).
 - No pills, no rounded cards, and no bar down one side of a box. Diff rows are the one exception, because they are square and tile edge to edge.
 - No labels above headings. A heading carries itself.
 - No neon rainbow. Only `light` glows, with `amber` and `flare` as signals. Blue never fills a region.

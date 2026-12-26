@@ -32,7 +32,7 @@ Exposed on `Hardlight.theme`:
 | `get` | `() => 'glass' \| 'frost'` | Returns the active theme. |
 | `toggle` | `() => void` | Switches between `'glass'` and `'frost'`. |
 
-Add `hl-satin` to a small transparent control to make it press in like satin; `hl-btn--line` does already. Set `data-grain="off"` on the root element to remove the grain from the light button's glow.
+`hl-satin` is optional: add it to a small transparent control to make it press in like satin. No component has it by default. Set `data-grain="off"` on the root element to remove the grain from the light button's glow.
 
 ## More
 

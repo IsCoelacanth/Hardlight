@@ -5,7 +5,7 @@ Four kinds of button: emissive light, hairline line, ghost and flare.
 | Kind | Class | Use |
 |---|---|---|
 | Light | `hl-btn hl-btn--light` | The one action the view exists for: send, apply, allow. One per view. |
-| Line | `hl-btn hl-btn--line` | Secondary actions. Plain at rest. On hover it dents under the pointer like satin, and on click it dents deeper. |
+| Line | `hl-btn hl-btn--line` | Secondary actions. Lights up on hover. Add `hl-satin` only if someone asks for it: the button then dents like satin under the pointer. |
 | Ghost | `hl-btn hl-btn--ghost` | Toolbars and quiet actions. With `aria-pressed="true"` it shows the lit toggle state. |
 | Flare | `hl-btn hl-btn--flare` | Destructive actions. Ask twice or offer Undo. |
 
