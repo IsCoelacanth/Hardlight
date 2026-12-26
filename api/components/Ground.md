@@ -1,6 +1,6 @@
 # Ground
 
-The one backdrop every entity floats on: black satin over `void`, with a few long, soft folds and no grain.
+The one backdrop every entity floats on: plain, near-black `void`, with no texture, gradient or light.
 
 `.hl-ground` · Foundations
 
@@ -32,7 +32,7 @@ Exposed on `Hardlight.theme`:
 | `get` | `() => 'glass' \| 'frost'` | Returns the active theme. |
 | `toggle` | `() => void` | Switches between `'glass'` and `'frost'`. |
 
-Add `hl-satin` to one scenic surface, such as sign-in, for the same cloth closer to the light. The backdrop has no grain; set `data-grain="off"` on the root element to remove it from the light button too.
+Add `hl-glass` to a small transparent control to let the satin light show through it; `hl-btn--line` has it already. Set `data-grain="off"` on the root element to remove the grain from the light button's glow.
 
 ## More
 

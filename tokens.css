@@ -1,6 +1,6 @@
 /* Hardlight — generated from tokens.json */
 :root, [data-theme="glass"] {
-  --void: #070707; /* The backdrop every entity rests on (`hl-ground`): black satin in Glass; pearl satin in Frost. Never use it inside a slab. */
+  --void: #070707; /* The backdrop every entity rests on (`hl-ground`): plain near-black in Glass; plain pale grey in Frost. Never use it inside a slab. */
   --glass-haze: #dbe6ea1a; /* The haze under the optional horizon (`hl-horizon`). Decorative only, never a border or fill. */
   --slab: #0c0d0e; /* Surface of an entity (`hl-slab`): panels, editors, the composer, menus. Matte and opaque. */
   --slab-2: #121415; /* Raised band inside a slab: slab heads, inactive tabs, user messages. */

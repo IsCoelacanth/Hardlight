@@ -31,11 +31,11 @@ Light in Hardlight behaves like light on film: a hot core, a coloured halo and a
 - One `halation-2` at rest per view: the primary button.
 - One lit slab (`is-lit`) per window.
 - `halation-3` only happens in response to something: hover on the light button, or ignition.
-- The ground does not glow. Its folds are a neutral sheen on black cloth, never tinted with `light`, so the only coloured light on a screen means something.
+- The ground does not glow, and has no sheen. The satin light (`--hl-satin`) shows only through small transparent controls, and it is neutral, never tinted with `light`.
 
 ## Light by day
 
 - In Frost the light cannot out-shine the page, so it deepens instead: `light` becomes a teal that holds 4.6:1 on paper, and `light-core` is the darkest point of a line, not the brightest.
 - Halation keeps the same three layers and the same budget. It reads as a soft coloured bloom around the light, never as a dark shadow.
 - Text glow (`hl-glow`) drops to the halo alone, so display type stays crisp on a pale ground.
-- The backdrop becomes pearl satin: white folds with no shade, so small text keeps its contrast.
+- The backdrop is plain pale grey. The satin light through glass turns to a faint graphite shade, so it still shows on paper.

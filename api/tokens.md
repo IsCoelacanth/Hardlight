@@ -63,7 +63,7 @@ color: #070707;
 
 | token | glass | frost | usage |
 | --- | --- | --- | --- |
-| `--void` | #070707 | #e6e8e7 | The backdrop every entity rests on (`hl-ground`): black satin in Glass; pearl satin in Frost. Never use it inside a slab. |
+| `--void` | #070707 | #e6e8e7 | The backdrop every entity rests on (`hl-ground`): plain near-black in Glass; plain pale grey in Frost. Never use it inside a slab. |
 | `--glass-haze` | #dbe6ea1a | #ffffff8c | The haze under the optional horizon (`hl-horizon`). Decorative only, never a border or fill. |
 | `--slab` | #0c0d0e | #fbfbfa | Surface of an entity (`hl-slab`): panels, editors, the composer, menus. Matte and opaque. |
 | `--well` | #060708 | #eef0ef | Recessed ground for inputs, readouts and code wells. Darker than the slab it sits in. |

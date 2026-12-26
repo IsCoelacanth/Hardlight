@@ -1,6 +1,6 @@
 # EmptyState
 
-The one scenic moment: a hero title on a closer fold of satin, for a workspace with nothing running yet.
+A hero title set straight on the ground, for a workspace with nothing running yet.
 
 `.hl-empty` · Surfaces
 

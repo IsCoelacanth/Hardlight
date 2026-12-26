@@ -45,7 +45,7 @@
     {
       "name": "Ground",
       "group": "Foundations",
-      "summary": "The one backdrop every entity floats on: black satin over void, with a few long, soft folds and no grain."
+      "summary": "The one backdrop every entity floats on: plain, near-black void, with no texture, gradient or light."
     },
     {
       "name": "Slab",
@@ -60,7 +60,7 @@
     {
       "name": "EmptyState",
       "group": "Surfaces",
-      "summary": "The one scenic moment: a hero title on a closer fold of satin, for a workspace with nothing running yet."
+      "summary": "A hero title set straight on the ground, for a workspace with nothing running yet."
     },
     {
       "name": "Button",
