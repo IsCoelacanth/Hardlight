@@ -26,7 +26,7 @@ Load `tokens.css` and `components/bundle.css`. Markup and CSS only; no JS requir
 | class or attribute | note |
 | --- | --- |
 | `.hl-btn--light` | Primary action fill with `halation-2` at rest. One per view. |
-| `.hl-btn--line` | Secondary action with `rim` border. |
+| `.hl-btn--line` | Secondary action with `rim` border. Presses in like satin on hover, deeper on click; `bundle.js` puts the dent under the pointer. |
 | `.hl-btn--ghost` | Quiet toolbar action; set `aria-pressed="true"` for a lit toggle. |
 | `.hl-btn--flare` | Destructive action. |
 | `.is-sm`, `.is-lg` | 26px and 40px heights (default 32px). |

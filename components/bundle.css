@@ -2,7 +2,6 @@
 
 /* ---------- Base ---------- */
 :root, [data-theme="glass"] {
-  --hl-satin: linear-gradient(112deg, transparent 22%, rgb(255 255 255 / 0.05) 36%, rgb(255 255 255 / 0.15) 47%, rgb(255 255 255 / 0.06) 55%, transparent 74%);
   --hl-tex-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.16 -0.04'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
   --hl-tex-fog: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0125' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.86  0 0 0 0 0.9  0 0 0 0 0.92  0 0 0 0.34 -0.15'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");
   --hl-tex-floor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0028 0.11' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9  0 0 0 0 0.95  0 0 0 0 1  0 0 0 1.1 -0.66'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");
@@ -65,15 +64,6 @@ input, textarea { caret-color: var(--light); }
   background: var(--void);
 }
 .hl-ground.is-contained { position: absolute; }
-
-/* ---------- Glass: the only place the satin light shows ---------- */
-/* The ground is dark. A small transparent element (a line button, or `hl-glass`) bends one soft band of light,
-   which slides across as the pointer arrives. Never on a slab, a page or an empty state. */
-.hl-glass {
-  background: var(--hl-satin) 50% 0 / 220% 100% no-repeat;
-}
-.hl-glass { transition: background-position var(--dur-sweep) var(--ease-snap); }
-.hl-glass:hover { background-position: 78% 0; }
 
 /* Opt-in only: never part of a component or a page unless someone asks for it. */
 .hl-horizon { position: relative; overflow: hidden; background: var(--void); }
@@ -204,7 +194,7 @@ input, textarea { caret-color: var(--light); }
   background: transparent; color: var(--ink);
   font: var(--text-type-control); letter-spacing: 0.01em;
   white-space: nowrap; text-decoration: none; cursor: pointer; user-select: none;
-  transition: background-color var(--dur-snap) var(--ease-snap), background-position var(--dur-sweep) var(--ease-snap), border-color var(--dur-snap) var(--ease-snap),
+  transition: background-color var(--dur-snap) var(--ease-snap), --hl-press var(--dur-sweep) var(--ease-snap), border-color var(--dur-snap) var(--ease-snap),
     box-shadow var(--dur-snap) var(--ease-snap), color var(--dur-snap) var(--ease-snap), transform var(--dur-snap) var(--ease-snap);
 }
 .hl-btn:active { transform: translateY(1px); }
@@ -215,8 +205,35 @@ input, textarea { caret-color: var(--light); }
 .hl-btn--light { isolation: isolate; background: var(--light); color: var(--on-light); box-shadow: var(--halation-2); }
 .hl-btn--light:hover { background: var(--light-core); box-shadow: var(--halation-3); }
 
-.hl-btn--line { border-color: var(--rim); color: var(--ink); background: var(--hl-satin) 50% 0 / 220% 100% no-repeat; }
-.hl-btn--line:hover { background-position: 78% 0; border-color: var(--light); color: var(--light-core); box-shadow: var(--halation-1); text-shadow: 0 0 8px var(--halo); }
+.hl-btn--line { border-color: var(--rim); color: var(--ink); }
+.hl-btn--line:hover { border-color: var(--light); color: var(--light-core); }
+
+/* ---------- Satin: a button that gives under the finger ---------- */
+/* Nothing at rest. `--hl-press` is how deep the finger is: 0 at rest, 1 on hover, 2 on click.
+   Layers, front to back: the hollow, the lip of cloth pushed up round it, creases pulled towards it, the sheet.
+   bundle.js sets `--hl-px` and `--hl-py` to the pointer; without it the dent sits in the middle. */
+@property --hl-press { syntax: "<number>"; inherits: false; initial-value: 0; }
+:root, [data-theme="glass"] { --hl-satin-lit: 255 255 255; --hl-satin-shade: 0 0 0; --hl-satin-hollow: 0 0 0; --hl-satin-lift: 0.8; --hl-satin-depth: 1; }
+[data-theme="frost"] { --hl-satin-lit: 255 255 255; --hl-satin-shade: 17 21 23; --hl-satin-hollow: 206 210 209; --hl-satin-lift: 3; --hl-satin-depth: 0.3; }
+.hl-satin, .hl-btn--line {
+  --hl-press: 0;
+  --l: calc(var(--hl-press) * var(--hl-satin-lift)); --d: calc(var(--hl-press) * var(--hl-satin-depth));
+  --at: var(--hl-px, 50%) var(--hl-py, 50%);
+  background:
+    radial-gradient(calc((18px + 10px * var(--hl-press)) * var(--s, 1)) calc((10px + 6px * var(--hl-press)) * var(--s, 1)) at var(--at), rgb(var(--hl-satin-hollow) / calc(0.5 * var(--hl-press))), rgb(var(--hl-satin-hollow) / calc(0.4 * var(--hl-press))) 40%, transparent),
+    radial-gradient(calc((38px + 16px * var(--hl-press)) * var(--s, 1)) calc((21px + 9px * var(--hl-press)) * var(--s, 1)) at var(--at), transparent 42%, rgb(var(--hl-satin-lit) / calc(0.11 * var(--l))) 62%, transparent),
+    conic-gradient(from 12deg at var(--at),
+      transparent, rgb(var(--hl-satin-lit) / calc(0.09 * var(--l))) 17deg, transparent 38deg, rgb(var(--hl-satin-shade) / calc(0.22 * var(--d))) 62deg,
+      rgb(var(--hl-satin-lit) / calc(0.11 * var(--l))) 84deg, transparent 112deg, rgb(var(--hl-satin-shade) / calc(0.2 * var(--d))) 150deg,
+      rgb(var(--hl-satin-lit) / calc(0.07 * var(--l))) 186deg, transparent 214deg, rgb(var(--hl-satin-shade) / calc(0.22 * var(--d))) 240deg,
+      rgb(var(--hl-satin-lit) / calc(0.1 * var(--l))) 266deg, transparent 296deg, rgb(var(--hl-satin-shade) / calc(0.18 * var(--d))) 330deg, transparent),
+    linear-gradient(rgb(var(--hl-satin-lit) / calc(0.05 * var(--l))) 0 0);
+  box-shadow: inset 0 calc(1px * var(--hl-press)) calc(5px * var(--hl-press)) rgb(var(--hl-satin-shade) / calc(0.4 * var(--d)));
+}
+.hl-btn--line.is-sm { --s: 0.62; }
+.hl-satin { transition: --hl-press var(--dur-sweep) var(--ease-snap); }
+.hl-satin:hover, .hl-btn--line:hover { --hl-press: 1; }
+.hl-satin:active, .hl-btn--line:active { --hl-press: 2; transition-duration: var(--dur-snap); }
 
 .hl-btn--ghost { color: var(--ink-2); }
 .hl-btn--ghost:hover { background: var(--slab-3); color: var(--ink); }
@@ -695,7 +712,6 @@ textarea.hl-input { height: auto; min-height: 76px; padding: var(--space-2) var(
 /* ---------- Frost: the light theme ---------- */
 [data-theme="frost"] {
   color-scheme: light;
-  --hl-satin: linear-gradient(112deg, transparent 22%, rgb(17 21 23 / 0.03) 36%, rgb(17 21 23 / 0.09) 47%, rgb(17 21 23 / 0.04) 55%, transparent 74%);
   --hl-tex-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.12 -0.03'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
   --hl-tex-fog: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0125' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.2 -0.08'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");
   --hl-tex-floor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='s' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0028 0.11' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.07  0 0 0 0 0.09  0 0 0 0 0.1  0 0 0 0.6 -0.36'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23s)'/%3E%3C/svg%3E");

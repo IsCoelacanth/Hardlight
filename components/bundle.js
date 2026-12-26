@@ -523,6 +523,17 @@
     }, true);
   }
 
+  /* The satin gives where the pointer is. */
+  on(D, 'pointermove', satin, { passive: true });
+  on(D, 'pointerdown', satin, { passive: true });
+  function satin(e) {
+    var el = e.target && e.target.closest && e.target.closest('.hl-btn--line, .hl-satin');
+    if (!el) return;
+    var r = el.getBoundingClientRect();
+    el.style.setProperty('--hl-px', (e.clientX - r.left).toFixed(1) + 'px');
+    el.style.setProperty('--hl-py', (e.clientY - r.top).toFixed(1) + 'px');
+  }
+
   function init(scope) {
     scope = scope || D;
     icons(); tooltips(); guardButtons();

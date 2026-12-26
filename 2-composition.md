@@ -1,6 +1,6 @@
 # Composition
 
-The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, light bent through glass, and a retro-futurist instrument panel.
+The page is a field, and the entities are objects placed on it. This comes from three sources: Bauhaus layout, a button that gives like satin, and a retro-futurist instrument panel.
 
 ## Entities on one ground
 
@@ -15,7 +15,7 @@ The page is a field, and the entities are objects placed on it. This comes from 
 - Primary forms carry meaning: the circle, the triangle and the square (see Signal). Do not use them as decoration elsewhere.
 - Registration marks (`has-marks`) can frame one hero slab per screen.
 
-## Retro-futurism and glass
+## Retro-futurism
 
 - There is no scenic background. An empty state, sign-in or onboarding screen is a `hero` title set straight on the plain ground, with no panel behind it.
 - The horizon (`hl-horizon`) is optional and never a default. Don't add it, or any grain or scratch texture, unless someone asks for it.
@@ -25,7 +25,7 @@ The page is a field, and the entities are objects placed on it. This comes from 
 ## What Hardlight is not
 
 - No glassmorphism and no blur behind surfaces. Slabs stay opaque and matte.
-- No gradients on surfaces. Gradients exist only inside light (seams and sweeps) and in the satin light through small glass controls.
+- No gradients on surfaces. Gradients exist only inside light (seams and sweeps) and in the satin of a button under the pointer.
 - No pills, no rounded cards, and no bar down one side of a box. Diff rows are the one exception, because they are square and tile edge to edge.
 - No labels above headings. A heading carries itself.
 - No neon rainbow. Only `light` glows, with `amber` and `flare` as signals. Blue never fills a region.
